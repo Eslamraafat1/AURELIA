@@ -1,0 +1,379 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ───────────────────────── Design tokens ─────────────────────────
+   Palette: ink, forest, ivory, sand, stone, coral, gold, sky.
+   Semantic tokens (bg / fg / surface …) flip between the two themes;
+   raw palette tokens never change and are used for art-directed moments. */
+
+:root {
+  color-scheme: light;
+
+  --bg: #f5f1e8;
+  --elevated: #fbf8f1;
+  --surface: #e8ddc9;
+  --surface-2: #ded2bb;
+  --fg: #17231f;
+  --muted: #5a635c;
+  --line: rgb(23 35 31 / 0.14);
+  --line-strong: rgb(23 35 31 / 0.32);
+  --primary: #183c32;
+  --on-primary: #f5f1e8;
+  --accent: #d98269;
+  --accent-text: #a44a31;
+  --gold-text: #7f6127;
+  --sky-text: #2f6570;
+  --scrim: rgb(23 35 31 / 0.55);
+  --shadow: 0 30px 60px -30px rgb(23 35 31 / 0.35);
+
+  --ff-display: var(--font-instrument), "Iowan Old Style", "Times New Roman", serif;
+  --ff-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --ff-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", monospace;
+
+  --header-h: 4.5rem;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0f1916;
+  --elevated: #15211d;
+  --surface: #1a2c26;
+  --surface-2: #213a31;
+  --fg: #f5f1e8;
+  --muted: #a8a698;
+  --line: rgb(245 241 232 / 0.13);
+  --line-strong: rgb(245 241 232 / 0.3);
+  --primary: #f5f1e8;
+  --on-primary: #17231f;
+  --accent: #e0907a;
+  --accent-text: #e9a08b;
+  --gold-text: #d2b47c;
+  --sky-text: #a9cfd7;
+  --scrim: rgb(5 10 8 / 0.7);
+  --shadow: 0 30px 60px -30px rgb(0 0 0 / 0.7);
+}
+
+html[lang="ar"] {
+  --ff-display: var(--font-amiri), "Geeza Pro", "Times New Roman", serif;
+  --ff-sans: var(--font-plex-arabic), "Segoe UI", Tahoma, sans-serif;
+  --ff-mono: var(--font-plex-mono), var(--font-plex-arabic), ui-monospace, monospace;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-elevated: var(--elevated);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+  --color-gold-text: var(--gold-text);
+  --color-sky-text: var(--sky-text);
+  --color-scrim: var(--scrim);
+
+  --color-ink: #17231f;
+  --color-forest: #183c32;
+  --color-forest-2: #244b3e;
+  --color-ivory: #f5f1e8;
+  --color-sand: #e8ddc9;
+  --color-stone: #b6b1a5;
+  --color-coral: #d98269;
+  --color-gold: #c8a66a;
+  --color-sky: #9cc5ce;
+
+  --font-display: var(--ff-display);
+  --font-sans: var(--ff-sans);
+  --font-mono: var(--ff-mono);
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+
+  --shadow-lift: var(--shadow);
+
+  --breakpoint-3xl: 112rem;
+}
+
+/* ───────────────────────── Base ───────────────────────── */
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--ff-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--fg);
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: clip;
+    transition:
+      background-color 0.5s var(--ease-soft),
+      color 0.5s var(--ease-soft);
+  }
+
+  /* Letter-spacing breaks Arabic joining — neutralise it everywhere in Arabic. */
+  html[lang="ar"] *:not([data-latin], [data-latin] *) {
+    letter-spacing: 0 !important;
+  }
+
+  /* Latin-only brand elements (the wordmark, coordinates) keep their Latin face in Arabic. */
+  [data-latin] {
+    font-family: var(--font-instrument), "Times New Roman", serif;
+  }
+  [data-latin="mono"] {
+    font-family: var(--font-plex-mono), ui-monospace, monospace;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #17231f;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  button,
+  [role="button"],
+  summary {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  img {
+    -webkit-user-drag: none;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+/* ───────────────────────── Typography & layout primitives ───────────────────────── */
+
+@utility display {
+  font-family: var(--ff-display);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+
+  html[lang="ar"] & {
+    line-height: 1.32;
+    font-weight: 700;
+  }
+}
+
+@utility eyebrow {
+  font-family: var(--ff-mono);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+
+  html[lang="ar"] & {
+    font-family: var(--ff-sans);
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+}
+
+@utility meta {
+  font-family: var(--ff-mono);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+
+  html[lang="ar"] & {
+    font-size: 0.8125rem;
+  }
+}
+
+/* Small caps label used by buttons, tabs and chips. */
+@utility label-caps {
+  font-family: var(--ff-sans);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+
+  html[lang="ar"] & {
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+}
+
+/* Fluid display scale */
+@utility text-d1 {
+  font-size: clamp(3.1rem, 10.4vw, 11.5rem);
+}
+@utility text-d2 {
+  font-size: clamp(2.6rem, 7vw, 7.25rem);
+}
+@utility text-d3 {
+  font-size: clamp(2.1rem, 4.6vw, 4.5rem);
+}
+@utility text-d4 {
+  font-size: clamp(1.6rem, 2.7vw, 2.6rem);
+}
+@utility text-lead {
+  font-size: clamp(1.05rem, 1.35vw, 1.3rem);
+  line-height: 1.55;
+}
+
+@utility container-x {
+  width: 100%;
+  max-width: 105rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+@utility section-y {
+  padding-block: clamp(4.5rem, 10vw, 10rem);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Consistent photographic grade across every image in the product. */
+@utility img-grade {
+  filter: saturate(0.94) contrast(1.03);
+}
+
+/* Animated underline for text links. Mirrors automatically in RTL. */
+@utility link-line {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  transition: background-size 0.5s var(--ease-expo);
+
+  &:hover,
+  &:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  [dir="rtl"] & {
+    background-position: 100% 100%;
+  }
+}
+
+/* Flip directional glyphs (arrows, chevrons) in RTL. */
+@utility flip-rtl {
+  [dir="rtl"] & {
+    transform: scaleX(-1);
+  }
+}
+
+/* Form field shared look */
+@utility field {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  padding: 0.85rem 1rem;
+  color: var(--fg);
+  font-size: 0.95rem;
+  transition: border-color 0.3s var(--ease-soft);
+
+  &::placeholder {
+    color: var(--muted);
+    opacity: 0.8;
+  }
+  &:hover {
+    border-color: var(--fg);
+  }
+  &:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px var(--accent);
+  }
+  &[aria-invalid="true"] {
+    border-color: var(--accent-text);
+  }
+}
+
+/* MapLibre chrome, tuned to the brand */
+.maplibregl-map {
+  font-family: var(--ff-sans);
+}
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+  background: color-mix(in srgb, var(--bg) 80%, transparent) !important;
+  color: var(--muted);
+}
+.maplibregl-ctrl-attrib a {
+  color: var(--fg);
+}
+.maplibregl-ctrl-group {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border: 1px solid var(--line-strong);
+}
+
+@keyframes aurelia-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+
+@keyframes aurelia-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes aurelia-scroll-hint {
+  0% {
+    transform: translateY(-100%);
+  }
+  60%,
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
