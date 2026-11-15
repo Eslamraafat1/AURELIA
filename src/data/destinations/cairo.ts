@@ -63,8 +63,74 @@ const cairo: Destination = {
   ],
   priceFrom: 180,
   priceTo: 480,
-  /*COVER*/
-  /*GALLERY*/
+  cover: {
+    src: "/images/destinations/cairo/cover.webp",
+    alt: {
+      en: "A string of three camels with riders, led on foot across golden desert sand below the pyramids of Giza",
+      ar: "قافلة من ثلاثة جِمال براكبيها يقودها رجل سيرًا على رمال الصحراء الذهبية أسفل أهرامات الجيزة",
+    },
+    caption: {
+      en: "The Giza plateau from the desert side, where the scale of the pyramids finally registers.",
+      ar: "هضبة الجيزة من جهة الصحراء، حيث يدرك المرء أخيرًا حجم الأهرامات الحقيقي.",
+    },
+  },
+  gallery: [
+    {
+      src: "/images/destinations/cairo/01.webp",
+      alt: {
+        en: "A vast sunlit courtyard ringed by pointed brick arcades, with a domed ablution fountain at its centre and a spiral minaret behind",
+        ar: "صحن فسيح تغمره الشمس تحيط به أروقة من عقود مدبّبة، تتوسطه ميضأة تعلوها قبة ومن خلفها مئذنة ملوية",
+      },
+      caption: {
+        en: "The court of Ibn Tulun, almost unchanged since 879 and usually this empty.",
+        ar: "صحن جامع ابن طولون، لم يكد يتغير منذ عام 879، وغالبًا ما يكون خاليًا هكذا.",
+      },
+    },
+    {
+      src: "/images/destinations/cairo/02.webp",
+      alt: {
+        en: "Looking up into a lofty domed chamber with carved wooden pendentives, round windows and a band of monumental Arabic calligraphy",
+        ar: "نظرة إلى أعلى داخل قاعة شاهقة تعلوها قبة، بمقرنصات خشبية منحوتة ونوافذ مستديرة وشريط من الخط العربي الكبير",
+      },
+      caption: {
+        en: "Inside the mausoleum of Sultan Hassan, the dome set on wooden stalactites.",
+        ar: "داخل قبة ضريح السلطان حسن، وهي ترتكز على مقرنصات من الخشب.",
+      },
+    },
+    {
+      src: "/images/destinations/cairo/03.webp",
+      alt: {
+        en: "A stone-arched bazaar lane at night, its stalls hung with glowing pierced-metal and coloured glass lamps, a few shoppers browsing",
+        ar: "زقاق بازار تعلوه عقود حجرية ليلًا، تتدلى في دكاكينه فوانيس مضيئة من المعدن المخرّم والزجاج الملوّن، وبضعة متسوّقين يتفرجون",
+      },
+      caption: {
+        en: "Khan el-Khalili after dark, when the lamp sellers do their own advertising.",
+        ar: "خان الخليلي بعد حلول الليل، حين يتولى باعة الفوانيس الدعاية لأنفسهم.",
+      },
+    },
+    {
+      src: "/images/destinations/cairo/04.webp",
+      alt: {
+        en: "Stone minarets and crenellated walls seen from below against a blue sky, with the edge of a painted wooden canopy overhead",
+        ar: "مآذن حجرية وجدران ذات شرفات مسنّنة كما تُرى من الأسفل قبالة سماء زرقاء، وفي الأعلى طرف مظلة خشبية مزخرفة",
+      },
+      caption: {
+        en: "On al-Mu'izz Street: the minarets of Qalawun and al-Nasir Muhammad, a few steps apart.",
+        ar: "في شارع المعز: مئذنتا قلاوون والناصر محمد، لا تفصل بينهما سوى خطوات.",
+      },
+    },
+    {
+      src: "/images/destinations/cairo/05.webp",
+      alt: {
+        en: "The sun setting between riverside tower blocks in silhouette, its light on the Nile and the masts of small sailing boats to one side",
+        ar: "الشمس تغرب بين أبراج سكنية على ضفة النهر تظهر ظلالًا داكنة، وضوؤها على صفحة النيل، وإلى الجانب صواري مراكب شراعية صغيرة",
+      },
+      caption: {
+        en: "Sunset on the Nile near Cairo University, the feluccas heading back to the bank.",
+        ar: "الغروب على النيل قرب جامعة القاهرة، والفلايك عائدة إلى الضفة.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Be at Giza when the gates open", ar: "كن في الجيزة لحظة فتح الأبواب" },

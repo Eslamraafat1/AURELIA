@@ -28,7 +28,41 @@ const rorbuNord: Accommodation = {
     ar: "راينه، جزيرة موسكينيسويا — على بُعد ساعة من مطار ليكنِس",
   },
   coords: { lat: 67.932, lng: 13.089 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/rorbu-nord/01.webp",
+      alt: {
+        en: "Red rorbu cabins on the shore of the Reinefjord beneath jagged peaks and a streaked evening sky",
+        ar: "أكواخ روربو حمراء على شاطئ مضيق راينه تحت قمم مسنَّنة وسماء مسائية مخطَّطة بالغيوم",
+      },
+      caption: {
+        en: "Reine in June, when the evening light never quite ends.",
+        ar: "راينه في يونيو، حين لا ينتهي ضوء المساء تمامًا.",
+      },
+    },
+    {
+      src: "/images/stays/rorbu-nord/02.webp",
+      alt: {
+        en: "Red fishermen's cabins on stilts over green water beneath a steep mountain in Å, Lofoten",
+        ar: "أكواخ صيادين حمراء على ركائز فوق ماء أخضر تحت جبل شاهق في قرية أو بلوفوتن",
+      },
+      caption: {
+        en: "On stilts, so a boat could tie up at the door.",
+        ar: "على ركائز، كي يُربط القارب عند الباب.",
+      },
+    },
+    {
+      src: "/images/stays/rorbu-nord/03.webp",
+      alt: {
+        en: "Wooden racks hung with drying cod beside red cabins and snow-streaked mountains at Hamnøy",
+        ar: "مناشر خشبية يتدلّى منها سمك القدّ المجفَّف بجوار أكواخ حمراء وجبال يخطّطها الثلج في هامنوي",
+      },
+      caption: {
+        en: "April: the cod racks are full and the village smells of the sea.",
+        ar: "أبريل: المناشر ممتلئة بالقدّ والقرية تفوح برائحة البحر.",
+      },
+    },
+  ],
   maxGuests: 40,
   amenities: ["sea-view", "mountain-view", "kitchen", "fireplace", "spa", "restaurant", "breakfast", "wifi"],
   rating: 4.7,

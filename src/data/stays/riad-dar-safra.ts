@@ -28,7 +28,41 @@ const riadDarSafra: Accommodation = {
     ar: "حيّ المواسين، على بُعد 10 دقائق سيرًا من ساحة جامع الفنا",
   },
   coords: { lat: 31.63, lng: -7.99 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/riad-dar-safra/01.webp",
+      alt: {
+        en: "Riad courtyard in Marrakech with slender trees, a stone fountain strewn with rose petals and a green zellige wall panel",
+        ar: "فناء رياض في مراكش فيه أشجار نحيلة ونافورة حجرية تنتثر عليها بتلات الورد ولوحة جدارية من الزليج الأخضر",
+      },
+      caption: {
+        en: "Trees, a fountain, zellige: the grammar of a Marrakech courtyard.",
+        ar: "شجر ونافورة وزليج: أبجدية الفناء المراكشي.",
+      },
+    },
+    {
+      src: "/images/stays/riad-dar-safra/02.webp",
+      alt: {
+        en: "Planted riad courtyard seen from the upper gallery, with a round table and white chairs on a tiled floor",
+        ar: "فناء رياض مزروع يُرى من الرواق العلوي، وفيه مائدة مستديرة وكراسٍ بيضاء على أرضية مبلّطة",
+      },
+      caption: {
+        en: "Breakfast is laid in the courtyard, under the orange leaves.",
+        ar: "يُمدّ الفطور في الفناء، تحت أوراق البرتقال.",
+      },
+    },
+    {
+      src: "/images/stays/riad-dar-safra/03.webp",
+      alt: {
+        en: "Riad suite with a tadelakt fireplace, a carved lantern, tall shuttered windows and a bed beneath a mezzanine",
+        ar: "جناح في رياض بموقد من التادلاكت وفانوس منقوش ونوافذ عالية ذات مصاريع وسرير تحت طابق نصفي",
+      },
+      caption: {
+        en: "A fireplace for January, when the medina nights turn cold.",
+        ar: "موقد لشهر يناير، حين تبرد ليالي المدينة العتيقة.",
+      },
+    },
+  ],
   maxGuests: 15,
   amenities: ["breakfast", "restaurant", "hammam", "pool", "fireplace", "wifi", "air-conditioning", "airport-transfer"],
   rating: 4.8,

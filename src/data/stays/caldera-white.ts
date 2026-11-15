@@ -28,7 +28,41 @@ const calderaWhite: Accommodation = {
     ar: "إيميروفيغلي، على بُعد 25 دقيقة سيرًا من فيرا على حافة الكالديرا",
   },
   coords: { lat: 36.433, lng: 25.423 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/caldera-white/01.webp",
+      alt: {
+        en: "Whitewashed terraces and a blue pool cut into the cliff high above Santorini's caldera",
+        ar: "مصاطب مطليّة بالأبيض ومسبح أزرق مقتطَع من الجرف عاليًا فوق كالديرا سانتوريني",
+      },
+      caption: {
+        en: "Three hundred metres of air between the pool and the sea.",
+        ar: "ثلاثمئة متر من الهواء بين المسبح والبحر.",
+      },
+    },
+    {
+      src: "/images/stays/caldera-white/02.webp",
+      alt: {
+        en: "Breakfast table on a white terrace overlooking the caldera, with a ship crossing the bay below",
+        ar: "مائدة فطور على شرفة بيضاء تطلّ على الكالديرا، وسفينة تعبر الخليج في الأسفل",
+      },
+      caption: {
+        en: "Breakfast is carried down to your own terrace.",
+        ar: "يُحمل الفطور إلى شرفتك الخاصة.",
+      },
+    },
+    {
+      src: "/images/stays/caldera-white/03.webp",
+      alt: {
+        en: "White roof terrace with an outdoor sofa on the caldera rim at Imerovigli, looking along the cliffs to Fira",
+        ar: "سطح أبيض عليه أريكة خارجية على حافة الكالديرا في إيميروفيغلي، مطلّ على امتداد الجروف حتى فيرا",
+      },
+      caption: {
+        en: "The rim path to Fira starts just beyond the parapet.",
+        ar: "ممشى الحافة إلى فيرا يبدأ خلف الحاجز مباشرة.",
+      },
+    },
+  ],
   maxGuests: 36,
   amenities: ["pool", "sea-view", "hot-tub", "spa", "bar", "breakfast", "air-conditioning", "wifi", "airport-transfer"],
   rating: 4.7,

@@ -63,8 +63,74 @@ const marrakech: Destination = {
   ],
   priceFrom: 210,
   priceTo: 640,
-  /*COVER*/
-  /*GALLERY*/
+  cover: {
+    src: "/images/destinations/marrakech/cover.webp",
+    alt: {
+      en: "A marble courtyard with a long reflecting pool, enclosed by walls of carved stucco, cedar wood and coloured tilework",
+      ar: "صحن رخامي يتوسطه حوض ماء مستطيل، تحيط به جدران من الجبس المنقوش وخشب الأرز والزليج الملوّن",
+    },
+    caption: {
+      en: "The courtyard of the Ben Youssef Madrasa, where zellige, stucco and cedar meet in strict order.",
+      ar: "صحن مدرسة ابن يوسف، حيث يجتمع الزليج والجبس والأرز في نظام صارم.",
+    },
+  },
+  gallery: [
+    {
+      src: "/images/destinations/marrakech/01.webp",
+      alt: {
+        en: "The square stone minaret of the Koutoubia rising above palms and red walls under a pink evening sky",
+        ar: "صومعة الكتبية الحجرية المربّعة ترتفع فوق النخيل والأسوار الحمراء تحت سماء مسائية وردية",
+      },
+      caption: {
+        en: "The Koutoubia at dusk, still the tallest thing in the old city after eight centuries.",
+        ar: "الكتبية عند الغسق: ما زالت أعلى ما في المدينة العتيقة بعد ثمانية قرون.",
+      },
+    },
+    {
+      src: "/images/destinations/marrakech/02.webp",
+      alt: {
+        en: "A cobalt-blue villa with yellow trim behind a square pool, surrounded by tall cacti and palms",
+        ar: "فيلا بأزرق كوبالتي وحوافّ صفراء خلف حوض مربّع، يحيط بها صبّار طويل ونخيل",
+      },
+      caption: {
+        en: "Jardin Majorelle: the painter's studio in the blue that now carries his name.",
+        ar: "حديقة ماجوريل: مرسم الفنان بالأزرق الذي صار يحمل اسمه.",
+      },
+    },
+    {
+      src: "/images/destinations/marrakech/03.webp",
+      alt: {
+        en: "Market stalls under scalloped awnings lit by bare bulbs, piled with oranges and dried fruit, with the Koutoubia minaret against a sunset sky",
+        ar: "أكشاك سوق تحت مظلات مسنّنة الحواف تضيئها مصابيح عارية، تتكدس عليها أكوام البرتقال والفواكه المجففة، وصومعة الكتبية ترتسم على سماء الغروب",
+      },
+      caption: {
+        en: "Jemaa el-Fnaa as the lamps come on: orange juice, dates and figs, and the evening crowd arriving.",
+        ar: "جامع الفنا لحظة إضاءة المصابيح: عصير برتقال وتمر وتين، وجمهور المساء يتوافد.",
+      },
+    },
+    {
+      src: "/images/destinations/marrakech/04.webp",
+      alt: {
+        en: "A spice shop with cones of ground spices, baskets of dried flowers and roots, and shelves of glass jars",
+        ar: "دكان عطّار فيه أهرام من التوابل المطحونة وسلال من الزهور والجذور المجففة ورفوف من المرطبانات الزجاجية",
+      },
+      caption: {
+        en: "A spice seller's display in the medina: cumin, turmeric, paprika and rosebuds by the scoop.",
+        ar: "بضاعة عطّار في المدينة العتيقة: كمون وكركم وفلفل أحمر وورد مجفف يُباع بالمغرفة.",
+      },
+    },
+    {
+      src: "/images/destinations/marrakech/05.webp",
+      alt: {
+        en: "A painted cedar ceiling seen from below, its octagonal centre filled with star patterns in red, gold and blue",
+        ar: "سقف من خشب الأرز المزوَّق كما يُرى من الأسفل، يتوسطه مثمَّن تملؤه زخارف نجمية بالأحمر والذهبي والأزرق",
+      },
+      caption: {
+        en: "Look up in the Bahia Palace: the ceilings were painted by craftsmen brought from Fez.",
+        ar: "ارفع رأسك في قصر الباهية: هذه السقوف زوّقها صنّاع جيء بهم من فاس.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Get lost in the souks, on purpose", ar: "تُه في الأسواق عن قصد" },

@@ -28,7 +28,41 @@ const rumahOmbak: Accommodation = {
     ar: "حافة سايان، على بُعد 15 دقيقة غرب أوبود",
   },
   coords: { lat: -8.505, lng: 115.243 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/rumah-ombak/01.webp",
+      alt: {
+        en: "Long dark-green infinity pool on a jungle ridge near Ubud, lined with white parasols and sunbeds",
+        ar: "مسبح لامتناهٍ طويل بلون أخضر داكن على حافة غابة قرب أوبود، تصطفّ بجانبه مظلات بيضاء وأسرّة استلقاء",
+      },
+      caption: {
+        en: "The pool runs out along the ridge and stops at the jungle.",
+        ar: "يمتدّ المسبح على طول الحافة ويتوقف عند الغابة.",
+      },
+    },
+    {
+      src: "/images/stays/rumah-ombak/02.webp",
+      alt: {
+        en: "Thatched stone pavilion with a Ganesha statue and a round lily pond above a forested valley in Bali",
+        ar: "جناح حجري مسقوف بالقش فيه تمثال غانيشا وبركة مستديرة فوق وادٍ تكسوه الغابة في بالي",
+      },
+      caption: {
+        en: "Thatch, carved stone and a valley of palms.",
+        ar: "قش وحجر منحوت ووادٍ من النخيل.",
+      },
+    },
+    {
+      src: "/images/stays/rumah-ombak/03.webp",
+      alt: {
+        en: "Bright green rice paddies near Ubud seen past red heliconia flowers, with palms on the horizon",
+        ar: "حقول أرز زاهية الخضرة قرب أوبود تُرى من خلف أزهار هيليكونيا حمراء، والنخيل عند الأفق",
+      },
+      caption: {
+        en: "The paddies begin where the garden ends.",
+        ar: "تبدأ حقول الأرز حيث تنتهي الحديقة.",
+      },
+    },
+  ],
   maxGuests: 18,
   amenities: ["pool", "yoga", "spa", "breakfast", "restaurant", "garden", "wifi", "airport-transfer"],
   rating: 4.7,

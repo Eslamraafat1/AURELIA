@@ -28,7 +28,41 @@ const villaCeleste: Accommodation = {
     ar: "برايانو، على بُعد 15 دقيقة بالسيارة من بوزيتانو",
   },
   coords: { lat: 40.612, lng: 14.525 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/villa-celeste/01.webp",
+      alt: {
+        en: "Infinity pool edged by a lawn, with the Li Galli islets on a hazy sea beyond",
+        ar: "مسبح لامتناهٍ تحفّه مرجة خضراء، ومن ورائه جُزر لي غالّي في بحر يغشاه الضباب",
+      },
+      caption: {
+        en: "The pool terrace, with the Li Galli islets straight ahead.",
+        ar: "مصطبة المسبح، وجُزر لي غالّي قبالتها مباشرة.",
+      },
+    },
+    {
+      src: "/images/stays/villa-celeste/02.webp",
+      alt: {
+        en: "The church of San Gennaro in Praiano with its majolica-tiled dome and bell tower above the sea",
+        ar: "كنيسة سان جينّارو في برايانو بقبّتها المكسوّة بالمايوليكا وبرج أجراسها فوق البحر",
+      },
+      caption: {
+        en: "San Gennaro's tiled dome, five minutes' walk from the gate.",
+        ar: "قبّة سان جينّارو الخزفية، على بُعد خمس دقائق سيرًا من البوابة.",
+      },
+    },
+    {
+      src: "/images/stays/villa-celeste/03.webp",
+      alt: {
+        en: "White houses of Praiano stepping down a steep green headland to the Tyrrhenian Sea",
+        ar: "بيوت برايانو البيضاء تنحدر على رأس أخضر شديد الانحدار نحو البحر التيراني",
+      },
+      caption: {
+        en: "Praiano, terraced between the mountain and the water.",
+        ar: "برايانو، مدرَّجة بين الجبل والماء.",
+      },
+    },
+  ],
   maxGuests: 8,
   amenities: ["pool", "sea-view", "private-chef", "kitchen", "garden", "breakfast", "wifi", "air-conditioning", "airport-transfer"],
   rating: 4.9,

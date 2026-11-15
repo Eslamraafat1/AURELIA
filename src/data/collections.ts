@@ -25,8 +25,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/mediterranean-summer.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "The small cove of Cala Deià on Mallorca seen from above, with turquoise water, a pebble beach and stone boathouses under pine-covered slopes",
+        ar: "خليج كالا دَيّا الصغير في مايوركا من الأعلى: ماء فيروزي وشاطئ حصوي ومرائب قوارب حجرية تحت منحدرات يكسوها الصنوبر",
+      },
+      caption: {
+        en: "Cala Deià, Mallorca: a cove reached on foot, which is most of its charm.",
+        ar: "كالا دَيّا في مايوركا: خليج يُبلَغ مشيًا، وفي ذلك معظم سحره.",
+      },
     },
     accent: "sky",
     destinationSlugs: ["amalfi-coast", "santorini", "mallorca", "dubrovnik"],
@@ -54,8 +60,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/beyond-the-ordinary.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "The silhouette of a person standing inside a glowing blue ice cave in Vatnajökull National Park, Iceland",
+        ar: "ظلّ شخص واقف داخل كهف جليدي أزرق متوهّج في متنزّه فاتنايوكول الوطني بآيسلندا",
+      },
+      caption: {
+        en: "Inside the ice at Vatnajökull, where daylight arrives already blue.",
+        ar: "داخل الجليد في فاتنايوكول، حيث يصل ضوء النهار أزرق سلفًا.",
+      },
     },
     accent: "coral",
     destinationSlugs: ["cappadocia", "iceland", "bali", "alula"],
@@ -92,8 +104,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/architecture-lovers.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "View through a vast pointed arch hung with chains of lamps into the open courtyard of the Mosque-Madrasa of Sultan Hassan in Cairo",
+        ar: "مشهد من خلال عقد مدبّب شاهق تتدلّى منه سلاسل القناديل إلى الصحن المكشوف لمسجد ومدرسة السلطان حسن في القاهرة",
+      },
+      caption: {
+        en: "The Mosque-Madrasa of Sultan Hassan, Cairo: fourteenth-century stone at the scale of a cliff.",
+        ar: "مسجد ومدرسة السلطان حسن في القاهرة: حجر من القرن الرابع عشر بمقياس الجرف.",
+      },
     },
     accent: "gold",
     destinationSlugs: ["kyoto", "cairo", "cappadocia", "marrakech", "alula"],
@@ -130,8 +148,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/a-week-in-the-wild.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "A dense herd of wildebeest pouring down a riverbank and crossing the Mara River in the northern Serengeti, with acacia trees behind",
+        ar: "قطيع كثيف من حيوانات النو يتدفّق على ضفة نهر مارا ويعبره في شمال سيرينغيتي، وخلفه أشجار السنط",
+      },
+      caption: {
+        en: "The Mara River crossing in the northern Serengeti, the hinge of the great migration.",
+        ar: "عبور نهر مارا في شمال سيرينغيتي، مفصل الهجرة الكبرى.",
+      },
     },
     accent: "forest",
     destinationSlugs: ["iceland", "patagonia", "swiss-alps", "serengeti"],
@@ -163,8 +187,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/desert-silence.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "Layered sandstone towers rising from rippled sand in Wadi Ashar, AlUla, in soft low light",
+        ar: "أبراج من الحجر الرملي المتطبّق ترتفع من رمل متموّج في وادي عشار بالعُلا تحت ضوء منخفض ناعم",
+      },
+      caption: {
+        en: "Wadi Ashar, AlUla. The loudest thing here is the wind moving sand.",
+        ar: "وادي عشار في العُلا. أعلى الأصوات هنا صوت الريح وهي تحرّك الرمل.",
+      },
     },
     accent: "gold",
     destinationSlugs: ["alula", "siwa-oasis", "marrakech", "cappadocia"],
@@ -192,8 +222,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/slow-living.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "A long row of moss-covered stone lanterns beside a quiet path under tall trees at Kasuga Taisha shrine in Nara",
+        ar: "صفّ طويل من الفوانيس الحجرية المكسوّة بالطحلب بمحاذاة درب هادئ تحت أشجار عالية في مزار كاسوغا تايشا في نارا",
+      },
+      caption: {
+        en: "The lantern path to Kasuga Taisha, Nara, best walked before breakfast.",
+        ar: "درب الفوانيس إلى كاسوغا تايشا في نارا، وأجمل ما يُمشى قبل الفطور.",
+      },
     },
     accent: "forest",
     destinationSlugs: ["nara", "luang-prabang", "mallorca", "azores"],
@@ -225,8 +261,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/hidden-islands.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "A tidal lagoon winding between steep green mountainsides towards the sea at Saksun in the Faroe Islands under low cloud",
+        ar: "بحيرة مدّية تتلوّى بين سفوح خضراء شديدة الانحدار نحو البحر في ساكسون بجزر فارو تحت غيم منخفض",
+      },
+      caption: {
+        en: "Saksun, on the Faroese island of Streymoy, where the lagoon empties and fills with the tide.",
+        ar: "ساكسون، في جزيرة ستريموي الفاروية، حيث تفرغ البحيرة وتمتلئ مع المدّ.",
+      },
     },
     accent: "sky",
     destinationSlugs: ["faroe-islands", "lofoten", "azores", "zanzibar"],
@@ -258,8 +300,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/the-art-of-escaping.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "Kvalvika beach in Lofoten seen from a grassy slope, with lines of surf on pale sand below dark, jagged peaks in low sunlight",
+        ar: "شاطئ كفالفيكا في لوفوتين من منحدر عشبي، وخطوط الموج على رمل شاحب أسفل قمم داكنة مسنّنة في ضوء شمس منخفضة",
+      },
+      caption: {
+        en: "Kvalvika, Lofoten. No road reaches it; you walk over the hill.",
+        ar: "كفالفيكا في لوفوتين. لا طريق يصل إليه؛ تعبر التل مشيًا.",
+      },
     },
     accent: "coral",
     destinationSlugs: ["siwa-oasis", "patagonia", "bali", "lofoten", "zanzibar"],
@@ -296,8 +344,14 @@ export const collections: Collection[] = [
     ],
     cover: {
       src: "/images/collections/extraordinary-stays.webp",
-      alt: { en: "FIXME", ar: "FIXME" },
-      caption: { en: "FIXME", ar: "FIXME" },
+      alt: {
+        en: "The lamplit courtyard of a Marrakech riad at night, with a marble fountain, slender trees, carved wooden screens and a seating alcove",
+        ar: "فناء رياض مراكشي مضاء بالقناديل ليلًا، فيه نافورة رخامية وأشجار نحيلة ومشربيات خشبية منقوشة وإيوان للجلوس",
+      },
+      caption: {
+        en: "A riad courtyard after dark: the blank street wall is forgotten the moment the door closes.",
+        ar: "فناء رياض بعد حلول الظلام: يُنسى جدار الشارع الأصمّ لحظة يُغلَق الباب.",
+      },
     },
     accent: "gold",
     destinationSlugs: ["kyoto", "cappadocia", "marrakech", "alula", "lofoten"],

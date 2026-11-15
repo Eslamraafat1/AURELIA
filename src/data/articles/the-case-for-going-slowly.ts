@@ -23,8 +23,14 @@ const article: Article = {
   readingMinutes: 6,
   cover: {
     src: "/images/journal/the-case-for-going-slowly/cover.webp",
-    alt: { en: "FIXME", ar: "FIXME" },
-    caption: { en: "FIXME", ar: "FIXME" },
+    alt: {
+      en: "Long wooden slow boats with painted roofs moored side by side below a rocky bank of the Mekong at Pakbeng in late sunlight",
+      ar: "قوارب خشبية طويلة بطيئة ذات سقوف ملوّنة راسية جنبًا إلى جنب أسفل ضفة صخرية لنهر الميكونغ في باكبينغ تحت شمس الأصيل",
+    },
+    caption: {
+      en: "The slow boats tied up for the night at Pakbeng, halfway to Luang Prabang.",
+      ar: "القوارب البطيئة مربوطة للمبيت في باكبينغ، في منتصف الطريق إلى لوانغ برابانغ.",
+    },
   },
   relatedSlugs: ["kyoto-in-the-quiet-hours", "the-lemon-terraces-of-amalfi", "siwa-the-oasis-at-the-edge"],
   featured: false,
@@ -62,8 +68,14 @@ const article: Article = {
       type: "image",
       image: {
         src: "/images/journal/the-case-for-going-slowly/01.webp",
-        alt: { en: "FIXME", ar: "FIXME" },
-        caption: { en: "FIXME", ar: "FIXME" },
+        alt: {
+          en: "A line of monks in orange robes receiving alms at dawn along a brick pavement beside a white temple wall in Luang Prabang",
+          ar: "صفّ من الرهبان بأرديتهم البرتقالية يتلقّون الصدقات فجرًا على رصيف من الطوب بمحاذاة سور معبد أبيض في لوانغ برابانغ",
+        },
+        caption: {
+          en: "The morning alms round in Luang Prabang. Watch from across the street, and leave the flash off.",
+          ar: "جولة الصدقات الصباحية في لوانغ برابانغ. راقبها من الجهة المقابلة للشارع، وأطفئ الفلاش.",
+        },
       },
     },
     { type: "h2", text: { en: "What the day-trippers miss", ar: "ما يفوت زوّار اليوم الواحد" } },
@@ -92,8 +104,14 @@ const article: Article = {
       type: "image",
       image: {
         src: "/images/journal/the-case-for-going-slowly/02.webp",
-        alt: { en: "FIXME", ar: "FIXME" },
-        caption: { en: "FIXME", ar: "FIXME" },
+        alt: {
+          en: "A stepped lane between honey-coloured stone houses with green shutters and potted plants in Fornalutx, Mallorca",
+          ar: "زقاق مدرّج بين بيوت حجرية عسلية اللون بمصاريع خضراء وأصص نباتات في فورنالوتش بمايوركا",
+        },
+        caption: {
+          en: "Fornalutx, in the Serra de Tramuntana: a village best seen at the speed of its own staircases.",
+          ar: "فورنالوتش، في جبال سييرا دي ترامونتانا: قرية أفضل ما تُرى بسرعة أدراجها.",
+        },
       },
     },
     { type: "h2", text: { en: "Four rules, loosely held", ar: "أربع قواعد، بلا تشدّد" } },

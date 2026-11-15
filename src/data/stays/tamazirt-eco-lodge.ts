@@ -28,7 +28,41 @@ const tamazirtEcoLodge: Accommodation = {
     ar: "عند طرف بساتين النخيل، على بُعد 10 دقائق من قلعة شالي",
   },
   coords: { lat: 29.203, lng: 25.519 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/tamazirt-eco-lodge/01.webp",
+      alt: {
+        en: "Kershef lodge of salt and clay with buttressed walls and palm-beam ends beneath a pale desert cliff in Siwa",
+        ar: "نُزل من الكرشيف، ملحٍ وطين، بجدران مدعَّمة وأطراف عوارض نخل بارزة تحت جرف صحراوي شاحب في سيوة",
+      },
+      caption: {
+        en: "Kershef takes the colour of whatever stands behind it.",
+        ar: "يأخذ الكرشيف لون ما يقف خلفه.",
+      },
+    },
+    {
+      src: "/images/stays/tamazirt-eco-lodge/02.webp",
+      alt: {
+        en: "Mud-brick buildings and young date palms on the sand beside one of Siwa's salt lakes in late light",
+        ar: "مبانٍ من الطوب الطيني ونخيل فتيّ على الرمل بجوار إحدى بحيرات سيوة المالحة في ضوء آخر النهار",
+      },
+      caption: {
+        en: "Late afternoon, when the lake turns to metal.",
+        ar: "آخر العصر، حين تصير البحيرة معدنًا.",
+      },
+    },
+    {
+      src: "/images/stays/tamazirt-eco-lodge/03.webp",
+      alt: {
+        en: "Siwa's palm groves and low houses seen from a rocky hill, with flat-topped mesas on the desert horizon",
+        ar: "بساتين نخيل سيوة وبيوتها الواطئة كما تُرى من تلّ صخري، وهضاب مسطَّحة القمم عند أفق الصحراء",
+      },
+      caption: {
+        en: "The oasis: palms to the last well, then sand.",
+        ar: "الواحة: نخيل حتى آخر بئر، ثم الرمل.",
+      },
+    },
+  ],
   maxGuests: 22,
   amenities: ["pool", "garden", "restaurant", "breakfast", "yoga", "spa", "fireplace"],
   rating: 4.6,

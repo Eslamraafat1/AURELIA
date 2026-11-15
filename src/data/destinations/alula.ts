@@ -59,9 +59,50 @@ const alula: Destination = {
   priceTo: 900,
   cover: {
     src: "/images/destinations/alula/cover.webp",
-    alt: { en: "__COVER_ALT__", ar: "__COVER_ALT__" },
+    alt: {
+      en: "Qasr al-Farid, a Nabataean tomb facade carved into a single rounded sandstone outcrop standing alone on the desert plain at Hegra",
+      ar: "قصر الفريد، واجهة مقبرة نبطية منحوتة في كتلة مستديرة منفردة من الحجر الرملي تقف وحدها على السهل الصحراوي في الحِجر",
+    },
+    caption: {
+      en: "Qasr al-Farid, the Lonely Castle: begun from the top down in the first century CE and never finished.",
+      ar: "قصر الفريد: بدأ نحته من الأعلى إلى الأسفل في القرن الأول الميلادي ولم يكتمل قط.",
+    },
   },
-  gallery: [],
+  gallery: [
+    {
+      src: "/images/destinations/alula/01.webp",
+      alt: {
+        en: "Roofless mudbrick houses of AlUla Old Town packed tightly together, seen from above",
+        ar: "بيوت البلدة القديمة في العُلا الطينية بلا سقوف، متراصّة بعضها إلى بعض كما تُرى من الأعلى",
+      },
+      caption: {
+        en: "The Old Town from above: some nine hundred houses sharing walls, lanes and shade.",
+        ar: "البلدة القديمة من علٍ: نحو تسعمئة بيت تتقاسم الجدران والأزقة والظل.",
+      },
+    },
+    {
+      src: "/images/destinations/alula/02.webp",
+      alt: {
+        en: "Elephant Rock, a sandstone outcrop with a natural arch shaped like the trunk of an elephant, standing on flat sand under a clear sky",
+        ar: "جبل الفيل، كتلة من الحجر الرملي فيها قوس طبيعي على هيئة خرطوم فيل، قائمة على رمل منبسط تحت سماء صافية",
+      },
+      caption: {
+        en: "Jabal AlFil, shaped by wind and water over millions of years and by no human hand.",
+        ar: "جبل الفيل، نحتته الريح والماء على مدى ملايين السنين ولم تمسسه يد.",
+      },
+    },
+    {
+      src: "/images/destinations/alula/03.webp",
+      alt: {
+        en: "Tall date palms and young banana plants along an earthen irrigation channel in the AlUla oasis, with sandstone cliffs visible beyond",
+        ar: "نخيل باسق وشتلات موز على امتداد ساقية ترابية في واحة العُلا، ومن ورائها تلوح جروف الحجر الرملي",
+      },
+      caption: {
+        en: "Inside the oasis, where palms shade the fruit trees and channels carry water from plot to plot.",
+        ar: "في قلب الواحة، حيث يظلّل النخيل أشجار الفاكهة وتحمل السواقي الماء من حوض إلى حوض.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Walk among the tombs of Hegra", ar: "تجوّل بين مقابر الحِجر" },

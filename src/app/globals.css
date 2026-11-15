@@ -351,6 +351,15 @@ html[lang="ar"] {
   }
 }
 
+@keyframes aurelia-curtain {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(0);
+  }
+}
+
 @keyframes aurelia-marquee {
   to {
     transform: translateX(-50%);

@@ -33,12 +33,12 @@ const patagoniaFitzRoyTrek: Experience = {
     {
       src: "/images/experiences/patagonia-fitz-roy-trek/01.webp",
       alt: {
-        en: "The granite spires of Fitz Roy lit orange by sunrise above dark hills, with the houses of El Chaltén in the foreground",
-        ar: "أبراج فيتز روي الغرانيتية مضاءة بلون برتقالي عند الشروق فوق تلال داكنة، وبيوت إل تشالتين في المقدمة",
+        en: "The granite spires of Fitz Roy glowing ember-orange at sunrise against a clear blue sky, the foothills below still in black shadow",
+        ar: "أبراج فيتز روي الغرانيتية تتوهّج ببرتقالي الجمر عند الشروق قبالة سماء زرقاء صافية، والتلال أسفلها ما زالت في ظلّ أسود",
       },
       caption: {
-        en: "Sunrise from El Chaltén: the village is still in shadow when the summit catches fire.",
-        ar: "الشروق من إل تشالتين: القرية ما زالت في الظل حين تشتعل القمة.",
+        en: "Sunrise at El Chaltén: the valley is still in shadow when the summit catches fire.",
+        ar: "الشروق في إل تشالتين: الوادي ما زال في الظل حين تشتعل القمة.",
       },
     },
     {

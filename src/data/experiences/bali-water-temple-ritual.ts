@@ -44,8 +44,8 @@ const baliWaterTempleRitual: Experience = {
     {
       src: "/images/experiences/bali-water-temple-ritual/02.webp",
       alt: {
-        en: "A carved stone gate and thatched shrines above the row of water spouts at Pura Tirta Empul, with bathers in the pool below",
-        ar: "بوابة حجرية منحوتة ومزارات مسقوفة بالقش فوق صفّ الميازيب في معبد تيرتا إمبول، ومستحمّون في الحوض أسفلها",
+        en: "A long row of carved stone spouts pouring spring water into the bathing pool at Pura Tirta Empul, each one dressed with flower offerings",
+        ar: "صفّ طويل من الميازيب الحجرية المنحوتة يصبّ ماء النبع في حوض الاستحمام بمعبد تيرتا إمبول، وعلى كل منها قرابين من الزهر",
       },
       caption: {
         en: "Each spout has its own purpose; your guide will tell you which to pass by.",

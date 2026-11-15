@@ -28,7 +28,41 @@ const hoshiAnRyokan: Accommodation = {
     ar: "غيون شيراكاوا، على بُعد 8 دقائق سيرًا من ضريح ياساكا",
   },
   coords: { lat: 35.005, lng: 135.775 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/hoshi-an-ryokan/01.webp",
+      alt: {
+        en: "Dim tatami room with open shoji screens framing red autumn maples in a garden",
+        ar: "غرفة تاتامي خافتة الضوء بحواجز شوجي مفتوحة تؤطّر أشجار قيقب خريفية حمراء في حديقة",
+      },
+      caption: {
+        en: "Screens open, the garden becomes the room's only picture.",
+        ar: "حين تُفتح الحواجز تصير الحديقة لوحة الغرفة الوحيدة.",
+      },
+    },
+    {
+      src: "/images/stays/hoshi-an-ryokan/02.webp",
+      alt: {
+        en: "Low wooden facade of a traditional Kyoto inn with tiled eaves, clay walls and bamboo fencing along a quiet street",
+        ar: "واجهة خشبية منخفضة لنُزل تقليدي في كيوتو بأفاريز قرميدية وجدران طينية وسياج من الخيزران على شارع هادئ",
+      },
+      caption: {
+        en: "From the street, a Kyoto ryokan gives very little away.",
+        ar: "من الشارع، لا يبوح الريوكان الكيوتي إلا بالقليل.",
+      },
+    },
+    {
+      src: "/images/stays/hoshi-an-ryokan/03.webp",
+      alt: {
+        en: "Traditional Japanese breakfast on a lacquer tray: grilled fish, rolled omelette, rice, pickles and tofu simmering in a paper pot",
+        ar: "فطور ياباني تقليدي على صينية من اللَّكّ: سمك مشويّ وعجّة ملفوفة وأرز ومخلّلات وتوفو يغلي في قِدر ورقية",
+      },
+      caption: {
+        en: "Breakfast, Kyoto style, arrives on a single tray.",
+        ar: "الفطور على الطريقة الكيوتية يصل على صينية واحدة.",
+      },
+    },
+  ],
   maxGuests: 22,
   amenities: ["breakfast", "restaurant", "garden", "hot-tub", "wifi", "air-conditioning"],
   rating: 4.9,

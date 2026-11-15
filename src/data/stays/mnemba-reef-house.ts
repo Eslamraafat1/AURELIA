@@ -28,7 +28,41 @@ const mnembaReefHouse: Accommodation = {
     ar: "ماتيمْوي، قبالة جزيرة منيمبا — على بُعد 75 دقيقة من المدينة الحجرية",
   },
   coords: { lat: -5.87, lng: 39.353 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/mnemba-reef-house/01.webp",
+      alt: {
+        en: "Curve of white sand and pale turquoise lagoon at Matemwe, Zanzibar, backed by coconut palms",
+        ar: "قوس من الرمل الأبيض وبحيرة ساحلية فيروزية فاتحة في ماتيمْوي بزنجبار، ومن خلفها نخيل جوز الهند",
+      },
+      caption: {
+        en: "High tide at Matemwe, the lagoon up to the palms.",
+        ar: "المدّ في ماتيمْوي، والبحيرة بالغةٌ جذوع النخيل.",
+      },
+    },
+    {
+      src: "/images/stays/mnemba-reef-house/02.webp",
+      alt: {
+        en: "Long blue swimming pool lined with coconut palms and shaded cabanas at a Zanzibar beach resort",
+        ar: "مسبح أزرق طويل يحفّه نخيل جوز الهند وأكشاك ظليلة في منتجع شاطئي بزنجبار",
+      },
+      caption: {
+        en: "For the hours when the sea has gone out to the reef.",
+        ar: "للساعات التي ينحسر فيها البحر إلى الشِّعاب.",
+      },
+    },
+    {
+      src: "/images/stays/mnemba-reef-house/03.webp",
+      alt: {
+        en: "Wide white beach at Matemwe with fishing boats anchored in the shallows, seen from a garden terrace",
+        ar: "شاطئ أبيض فسيح في ماتيمْوي ترسو قوارب الصيد في ضحاضحه، كما يُرى من شرفة حديقة",
+      },
+      caption: {
+        en: "The village fleet, waiting for the evening tide.",
+        ar: "أسطول القرية، في انتظار مدّ المساء.",
+      },
+    },
+  ],
   maxGuests: 32,
   amenities: ["beach-access", "pool", "sea-view", "spa", "restaurant", "bar", "breakfast", "airport-transfer", "wifi"],
   rating: 4.8,

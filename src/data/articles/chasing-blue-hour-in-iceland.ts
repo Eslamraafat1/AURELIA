@@ -23,8 +23,14 @@ const article: Article = {
   readingMinutes: 6,
   cover: {
     src: "/images/journal/chasing-blue-hour-in-iceland/cover.webp",
-    alt: { en: "FIXME", ar: "FIXME" },
-    caption: { en: "FIXME", ar: "FIXME" },
+    alt: {
+      en: "Icebergs and thin sheet ice on the Jökulsárlón glacier lagoon at dusk, the whole scene tinted deep blue",
+      ar: "جبال جليدية وصفائح جليد رقيقة على بحيرة يوكولسارلون الجليدية عند الغسق، والمشهد كله مصطبغ بأزرق عميق",
+    },
+    caption: {
+      en: "Jökulsárlón at dusk, when ice, water and air settle into the same blue.",
+      ar: "يوكولسارلون عند الغسق، حين يستقرّ الجليد والماء والهواء على الأزرق نفسه.",
+    },
   },
   destinationSlug: "iceland",
   relatedSlugs: ["kyoto-in-the-quiet-hours", "the-case-for-going-slowly", "siwa-the-oasis-at-the-edge"],
@@ -63,8 +69,14 @@ const article: Article = {
       type: "image",
       image: {
         src: "/images/journal/chasing-blue-hour-in-iceland/01.webp",
-        alt: { en: "FIXME", ar: "FIXME" },
-        caption: { en: "FIXME", ar: "FIXME" },
+        alt: {
+          en: "Pale blue icebergs floating on still water at Jökulsárlón at dawn, under violet cloud with pink light on distant snowy mountains",
+          ar: "جبال جليدية بزرقة شاحبة تطفو على ماء ساكن في يوكولسارلون عند الفجر، تحت سحب بنفسجية وضوء وردي على جبال ثلجية بعيدة",
+        },
+        caption: {
+          en: "Dawn on the lagoon: the first warm light reaches the ice cap while the water is still in twilight.",
+          ar: "الفجر على البحيرة: أول ضوء دافئ يبلغ القلنسوة الجليدية والماء ما زال في الشفق.",
+        },
       },
     },
     { type: "h2", text: { en: "Ice on black sand", ar: "جليد على رمل أسود" } },
@@ -93,8 +105,14 @@ const article: Article = {
       type: "image",
       image: {
         src: "/images/journal/chasing-blue-hour-in-iceland/02.webp",
-        alt: { en: "FIXME", ar: "FIXME" },
-        caption: { en: "FIXME", ar: "FIXME" },
+        alt: {
+          en: "Chunks of clear blue glacier ice scattered along a black sand beach at the water’s edge near Jökulsárlón under an overcast sky",
+          ar: "قطع من جليد الأنهار الجليدية الأزرق الشفاف متناثرة على شاطئ من الرمل الأسود عند حافة الماء قرب يوكولسارلون تحت سماء ملبّدة",
+        },
+        caption: {
+          en: "Breiðamerkursandur, where the Atlantic hands the icebergs back in pieces.",
+          ar: "برايداميركورساندور، حيث يعيد الأطلسي الجبال الجليدية قطعًا.",
+        },
       },
     },
     { type: "h2", text: { en: "Working notes", ar: "ملاحظات عمل" } },

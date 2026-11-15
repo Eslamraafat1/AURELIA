@@ -28,7 +28,41 @@ const kayaStoneHouse: Accommodation = {
     ar: "أوتشيسار، على بُعد 10 دقائق من غوريمِه",
   },
   coords: { lat: 38.63, lng: 34.806 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/kaya-stone-house/01.webp",
+      alt: {
+        en: "Stone cave house built against pale fairy chimneys under a deep blue Cappadocian sky",
+        ar: "بيت كهفي حجري ملتصق بمداخن الجنّيات الشاحبة تحت سماء كبادوكيا شديدة الزرقة",
+      },
+      caption: {
+        en: "Half built, half carved: a cave house in the tuff.",
+        ar: "نصفه مبنيّ ونصفه منحوت: بيت كهفي في حجر التوف.",
+      },
+    },
+    {
+      src: "/images/stays/kaya-stone-house/02.webp",
+      alt: {
+        en: "Stone-paved hotel terrace in Uçhisar with wooden tables, clay jars and a glazed breakfast room",
+        ar: "مصطبة فندق مبلّطة بالحجر في أوتشيسار، عليها طاولات خشبية وجرار فخارية وقاعة فطور زجاجية",
+      },
+      caption: {
+        en: "The breakfast terrace, open to the whole valley.",
+        ar: "مصطبة الفطور، مفتوحة على الوادي كله.",
+      },
+    },
+    {
+      src: "/images/stays/kaya-stone-house/03.webp",
+      alt: {
+        en: "Stone houses of Uçhisar stacked on the slope beneath the village's honeycombed rock citadel",
+        ar: "بيوت أوتشيسار الحجرية متراصّة على السفح تحت قلعة القرية الصخرية المثقَّبة كقرص العسل",
+      },
+      caption: {
+        en: "Uçhisar, climbing toward its citadel of rock.",
+        ar: "أوتشيسار، صاعدةً نحو قلعتها الصخرية.",
+      },
+    },
+  ],
   maxGuests: 24,
   amenities: ["breakfast", "restaurant", "hammam", "fireplace", "mountain-view", "garden", "wifi", "airport-transfer"],
   rating: 4.8,

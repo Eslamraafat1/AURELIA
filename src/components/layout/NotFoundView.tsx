@@ -1,11 +1,12 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { ButtonLink } from "@/components/ui/Button";
 import { useI18n } from "@/i18n";
 import { formatCoords } from "@/lib/utils";
 
 /** Shared "off the map" screen: used by not-found.tsx and by detail pages for unknown local ids. */
-export function NotFoundView({ title, body }: { title?: string; body?: string }) {
+export function NotFoundView({ title, body, action }: { title?: string; body?: string; /** Optional extra action rendered before the default links. */ action?: ReactNode }) {
   const { c } = useI18n();
   return (
     <section className="container-x flex min-h-[86dvh] flex-col justify-center pb-24 pt-[calc(var(--header-h)+4rem)]">
@@ -16,7 +17,8 @@ export function NotFoundView({ title, body }: { title?: string; body?: string })
         {formatCoords(0, 0)}
       </p>
       <div className="mt-10 flex flex-wrap gap-3">
-        <ButtonLink href="/" arrow>
+        {action}
+        <ButtonLink href="/" arrow={!action} variant={action ? "outline" : "primary"}>
           {c.notFound.home}
         </ButtonLink>
         <ButtonLink href="/explore" variant="outline">

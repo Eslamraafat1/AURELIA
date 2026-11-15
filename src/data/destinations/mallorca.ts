@@ -59,9 +59,50 @@ const mallorca: Destination = {
   priceTo: 600,
   cover: {
     src: "/images/destinations/mallorca/cover.webp",
-    alt: { en: "__COVER_ALT__", ar: "__COVER_ALT__" },
+    alt: {
+      en: "The narrow cove of Caló des Moro, with turquoise water between pale limestone cliffs topped with pines and a small strip of sand",
+      ar: "خليج كالو ديس مورو الضيق بمياهه الفيروزية بين جروف كلسية شاحبة تعلوها أشجار الصنوبر، وعند طرفه شريط صغير من الرمل",
+    },
+    caption: {
+      en: "Caló des Moro near Santanyí, the kind of inlet the south-east coast keeps around every headland.",
+      ar: "كالو ديس مورو قرب سانتانيي، واحد من الخلجان التي يخبئها الساحل الجنوبي الشرقي خلف كل رأس بحري.",
+    },
   },
-  gallery: [],
+  gallery: [
+    {
+      src: "/images/destinations/mallorca/01.webp",
+      alt: {
+        en: "The white lighthouse of Cap de Formentor on a rocky headland high above the sea, with the road winding up to it",
+        ar: "منارة رأس فورمنتور البيضاء على نتوء صخري عالٍ فوق البحر، والطريق يتلوّى صاعداً إليها",
+      },
+      caption: {
+        en: "The last bends of the road to Cap de Formentor, the northern end of the island.",
+        ar: "المنعطفات الأخيرة من الطريق إلى رأس فورمنتور، نهاية الجزيرة الشمالية.",
+      },
+    },
+    {
+      src: "/images/destinations/mallorca/02.webp",
+      alt: {
+        en: "Honey-coloured stone houses of Deià stacked on a hillside among cypresses and palms under a blue sky",
+        ar: "بيوت دَيّا الحجرية بلون العسل متراكبة على سفح تلّ بين أشجار السرو والنخيل تحت سماء زرقاء",
+      },
+      caption: {
+        en: "Deià, a hill village of stone and cypress in the Serra de Tramuntana.",
+        ar: "دَيّا، قرية من حجر وسرو على تلّ في جبال ترامونتانا.",
+      },
+    },
+    {
+      src: "/images/destinations/mallorca/03.webp",
+      alt: {
+        en: "The Gothic cathedral of Palma with its buttresses and pinnacles reflected in the lake of the Parc de la Mar",
+        ar: "كاتدرائية بالما القوطية بدعاماتها وأبراجها المدببة منعكسة على بحيرة حديقة بارك دي لا مار",
+      },
+      caption: {
+        en: "La Seu above the old sea wall, doubled in the water of the Parc de la Mar.",
+        ar: "لا سيو فوق السور البحري القديم، وصورتها مضاعفة على ماء بارك دي لا مار.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Drive the Tramuntana road", ar: "قُد على طريق ترامونتانا" },

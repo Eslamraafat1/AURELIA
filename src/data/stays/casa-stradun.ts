@@ -28,7 +28,41 @@ const casaStradun: Accommodation = {
     ar: "البلدة القديمة، على بُعد 4 دقائق سيرًا من بوابة بيلِه",
   },
   coords: { lat: 42.641, lng: 18.108 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/casa-stradun/01.webp",
+      alt: {
+        en: "Washing strung between stone houses on a narrow lane in Dubrovnik's Old Town",
+        ar: "غسيل منشور بين بيوت حجرية في زقاق ضيّق بالبلدة القديمة في دوبروفنيك",
+      },
+      caption: {
+        en: "The view from a shuttered window, one lane off the Stradun.",
+        ar: "الإطلالة من نافذة ذات مصاريع، على بُعد زقاق واحد من سترادون.",
+      },
+    },
+    {
+      src: "/images/stays/casa-stradun/02.webp",
+      alt: {
+        en: "Terracotta rooftops of Dubrovnik's Old Town with the Franciscan monastery tower and the Adriatic beyond",
+        ar: "أسطح قرميدية في البلدة القديمة بدوبروفنيك، وبرج دير الفرنسيسكان والبحر الأدرياتيكي من ورائها",
+      },
+      caption: {
+        en: "From the loft terrace: tiles, bell towers, sea.",
+        ar: "من شرفة العلّية: قرميد وأبراج أجراس وبحر.",
+      },
+    },
+    {
+      src: "/images/stays/casa-stradun/03.webp",
+      alt: {
+        en: "Empty limestone lane between high stone walls in Dubrovnik's Old Town",
+        ar: "زقاق خالٍ من الحجر الجيري بين جدران حجرية عالية في البلدة القديمة بدوبروفنيك مع أول الضوء",
+      },
+      caption: {
+        en: "Before eight, the old town belongs to those who sleep in it.",
+        ar: "قبل الثامنة، البلدة القديمة ملكٌ لمن يبيتون فيها.",
+      },
+    },
+  ],
   maxGuests: 17,
   amenities: ["breakfast", "bar", "wifi", "air-conditioning", "sea-view", "airport-transfer"],
   rating: 4.5,

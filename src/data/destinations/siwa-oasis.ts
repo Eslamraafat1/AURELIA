@@ -75,19 +75,19 @@ const siwaOasis: Destination = {
     {
       src: "/images/destinations/siwa-oasis/01.webp",
       alt: {
-        en: "Eroded mud-and-salt walls of Shali fortress in low golden light, with the town of Siwa beyond",
-        ar: "جدران قلعة شالي المتآكلة من الطين والملح في ضوء ذهبي خافت، وخلفها بلدة سيوة",
+        en: "The roofless mud-and-salt ruins of Shali fortress seen from above, with a rocky hill, the modern town, palm groves and a salt lake beyond",
+        ar: "أطلال قلعة شالي من الطين والملح بلا أسقف كما تُرى من الأعلى، وخلفها تلّ صخري والبلدة الحديثة وبساتين النخيل وبحيرة مالحة",
       },
       caption: {
-        en: "Shali at first light: a town built of salt, undone by rain.",
-        ar: "شالي عند أول الضوء: بلدةٌ بُنيت من الملح وأذابها المطر.",
+        en: "Shali from the top: a town built of salt, undone by rain.",
+        ar: "شالي من أعلاها: بلدةٌ بُنيت من الملح وأذابها المطر.",
       },
     },
     {
       src: "/images/destinations/siwa-oasis/02.webp",
       alt: {
-        en: "A turquoise salt pool with white-crusted banks under a wide, cloud-streaked desert sky",
-        ar: "بركة ملحٍ فيروزية بضفافٍ يكسوها البياض تحت سماء صحراوية واسعة تخطّها الغيوم",
+        en: "A turquoise salt pool with bare earthen banks under a wide, cloud-scattered desert sky, a lone figure at its edge",
+        ar: "بركة ملحٍ فيروزية بضفافٍ ترابية عارية تحت سماء صحراوية واسعة تتناثر فيها الغيوم، وعلى حافتها شخصٌ وحيد",
       },
       caption: {
         en: "The salt pools east of town, where nobody has ever managed to sink.",

@@ -28,7 +28,41 @@ const estanciaViento: Accommodation = {
     ar: "وادي نهر لاس فويلتاس، على بُعد 15 دقيقة من إل تشالتين",
   },
   coords: { lat: -49.331, lng: -72.886 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/estancia-viento/01.webp",
+      alt: {
+        en: "Low red-roofed estancia buildings sheltered by poplars on the Patagonian steppe, with snow-covered mountains behind",
+        ar: "مباني مزرعة منخفضة بأسقف حمراء تحتمي بأشجار الحور في سهوب باتاغونيا، ومن خلفها جبال يكسوها الثلج",
+      },
+      caption: {
+        en: "Poplars are planted for one reason here: the wind.",
+        ar: "يُزرع الحور هنا لسبب واحد: الريح.",
+      },
+    },
+    {
+      src: "/images/stays/estancia-viento/02.webp",
+      alt: {
+        en: "Granite spires of Fitz Roy rising above a blue lake and forested hills near El Chaltén",
+        ar: "أبراج فيتز روي الغرانيتية تعلو بحيرة زرقاء وتلالًا تكسوها الغابة قرب إل تشالتين",
+      },
+      caption: {
+        en: "Fitz Roy, the clock by which the estancia keeps time.",
+        ar: "فيتز روي، الساعة التي تضبط المزرعة وقتها عليها.",
+      },
+    },
+    {
+      src: "/images/stays/estancia-viento/03.webp",
+      alt: {
+        en: "Angora goats and llamas grazing golden steppe above a wooden corral of horses, with bare hills beyond",
+        ar: "ماعز أنغورا ولامات ترعى سهبًا ذهبيًا فوق حظيرة خشبية للخيل، ومن ورائها تلال جرداء",
+      },
+      caption: {
+        en: "Still a working station, and the animals have right of way.",
+        ar: "ما زالت مزرعة عاملة، وللدوابّ حقّ المرور أولًا.",
+      },
+    },
+  ],
   maxGuests: 22,
   amenities: ["mountain-view", "fireplace", "restaurant", "bar", "breakfast", "hot-tub", "garden", "airport-transfer"],
   rating: 4.6,

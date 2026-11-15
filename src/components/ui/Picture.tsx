@@ -32,7 +32,9 @@ export function Picture({ image, sizes, priority, className, imgClassName, decor
   const alt = decorative ? "" : tx(image.alt);
 
   return (
-    <div className={cn("relative overflow-hidden bg-surface", className)}>
+    // `relative` and `absolute` are both plain utilities, so whichever the stylesheet lists last
+    // wins. Only add `relative` when the caller has not positioned the wrapper itself.
+    <div className={cn(!/(^|\s)(absolute|fixed|sticky)(\s|$)/.test(className ?? "") && "relative", "overflow-hidden bg-surface", className)}>
       {failed ? (
         <div
           role={decorative ? undefined : "img"}

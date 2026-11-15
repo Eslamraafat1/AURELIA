@@ -8,3 +8,7 @@ next-env.d.ts
 .DS_Store
 npm-debug.log*
 .image-cache
+.vercel
+
+.vercel
+.env*

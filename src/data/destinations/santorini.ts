@@ -59,9 +59,50 @@ const santorini: Destination = {
   priceTo: 900,
   cover: {
     src: "/images/destinations/santorini/cover.webp",
-    alt: { en: "__COVER_ALT__", ar: "__COVER_ALT__" },
+    alt: {
+      en: "Blue-domed whitewashed churches and a bell tower in Oia above the dark blue water of the Santorini caldera, with cliffs curving away into the distance",
+      ar: "كنائس مطلية بالجير بقباب زرقاء وبرج أجراس في إيا فوق المياه الزرقاء الداكنة لفوّهة سانتوريني، والجروف تنحني مبتعدة في الأفق",
+    },
+    caption: {
+      en: "The blue domes of Oia, with the caldera wall running south towards Imerovigli and Fira.",
+      ar: "قباب إيا الزرقاء، وجدار الفوّهة يمتد جنوباً نحو إيميروفيغلي وفيرا.",
+    },
   },
-  gallery: [],
+  gallery: [
+    {
+      src: "/images/destinations/santorini/01.webp",
+      alt: {
+        en: "The white houses, windmill and church domes of Oia stepping down the cliff in warm light just before sunset",
+        ar: "بيوت إيا البيضاء وطاحونتها وقباب كنائسها تنحدر على الجرف في ضوء دافئ قبيل الغروب",
+      },
+      caption: {
+        en: "Oia in the last hour of daylight, when the limewash turns from white to apricot.",
+        ar: "إيا في ساعة النهار الأخيرة، حين يتحول الجير من الأبيض إلى لون المشمش.",
+      },
+    },
+    {
+      src: "/images/destinations/santorini/02.webp",
+      alt: {
+        en: "Old Assyrtiko vines trained into low basket shapes on volcanic soil, with a dry-stone wall and a hillside village behind",
+        ar: "دوالي أسيرتيكو معمّرة مجدولة على هيئة سلال منخفضة فوق تربة بركانية، ومن خلفها جدار من حجر جاف وقرية على السفح",
+      },
+      caption: {
+        en: "The vines of Santorini are woven into baskets close to the ground, sheltering the grapes from wind and sun.",
+        ar: "دوالي سانتوريني تُجدل سلالاً ملاصقة للأرض تحمي العناقيد من الريح والشمس.",
+      },
+    },
+    {
+      src: "/images/destinations/santorini/03.webp",
+      alt: {
+        en: "The rust-red cliffs of Red Beach dropping into clear blue-green water, with a catamaran anchored in the bay",
+        ar: "جروف الشاطئ الأحمر بلونها الصدئي تهبط إلى مياه صافية بين الأزرق والأخضر، وقارب كاتاماران راسٍ في الخليج",
+      },
+      caption: {
+        en: "Red Beach near Akrotiri, where oxidised lava colours both the cliff and the sand.",
+        ar: "الشاطئ الأحمر قرب أكروتيري، حيث تصبغ الحمم المتأكسدة الجرف والرمل معاً.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Walk the rim from Fira to Oia", ar: "امشِ على الحافة من فيرا إلى إيا" },

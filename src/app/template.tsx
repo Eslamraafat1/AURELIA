@@ -1,24 +1,14 @@
-"use client";
-
-import { motion } from "motion/react";
 import type { ReactNode } from "react";
-import { DURATION, EASE_CINE } from "@/lib/motion";
 
 /**
  * Page transition. A template re-mounts on every navigation, so each route enters with a forest
- * curtain lifting away. Content underneath is never hidden or delayed: the curtain is
- * pointer-events-none and gone in well under a second.
+ * curtain lifting away. The curtain is a pure CSS animation: it lifts even if JavaScript is slow
+ * or fails, it never intercepts input, and reduced-motion users skip straight to the page.
  */
 export default function Template({ children }: { children: ReactNode }) {
   return (
     <>
-      <motion.div
-        aria-hidden
-        className="pointer-events-none fixed inset-0 z-[45] origin-top bg-forest"
-        initial={{ scaleY: 1 }}
-        animate={{ scaleY: 0 }}
-        transition={{ duration: DURATION.base + 0.1, ease: EASE_CINE }}
-      />
+      <div aria-hidden className="pointer-events-none fixed inset-0 z-[45] origin-top bg-forest [animation:aurelia-curtain_0.8s_cubic-bezier(0.65,0,0.35,1)_both]" />
       {children}
     </>
   );

@@ -11,8 +11,8 @@ const fincaSonBrisa: Accommodation = {
   },
   description: [
     {
-      en: "The Sóller valley is a bowl of citrus held in the grey limestone of the Serra de Tramuntana, and for centuries the only easy way out of it was by sea. Finca Son Brisa stands on its eastern slope, at the end of a lane walled in dry stone: a seventeenth-century possessió with ochre walls, green shutters and a tiled roof weighted with rocks against the wind. Below the house the terraces go down in steps — oranges first, then lemons, then olive trees older than the building.",
-      ar: "وادي سويّر حوضٌ من الحمضيات يحتضنه الحجر الجيري الرمادي لجبال سيرّا دي ترامونتانا، وظلّ البحر قرونًا طريقَ الخروج السهل الوحيد منه. على سفحه الشرقي، عند نهاية درب تحفّه جدران الحجر المرصوف بلا ملاط، تقوم «فينكا سون بريسا»: ضيعة «بوسيسيو» من القرن السابع عشر بجدران بلون المَغْرة ومصاريع خضراء وسقف قرميدي ثُقِّل بالحجارة اتّقاءً للريح. وتحت البيت تنزل المصاطب درجاتٍ: البرتقال أولًا، ثم الليمون، ثم أشجار زيتون أقدم من المبنى نفسه.",
+      en: "The Sóller valley is a bowl of citrus held in the grey limestone of the Serra de Tramuntana, and for centuries the only easy way out of it was by sea. Finca Son Brisa stands on its eastern slope, at the end of a lane walled in dry stone: a seventeenth-century possessió with ochre walls, faded turquoise shutters and a tiled roof weighted with rocks against the wind. Below the house the terraces go down in steps — oranges first, then lemons, then olive trees older than the building.",
+      ar: "وادي سويّر حوضٌ من الحمضيات يحتضنه الحجر الجيري الرمادي لجبال سيرّا دي ترامونتانا، وظلّ البحر قرونًا طريقَ الخروج السهل الوحيد منه. على سفحه الشرقي، عند نهاية درب تحفّه جدران الحجر المرصوف بلا ملاط، تقوم «فينكا سون بريسا»: ضيعة «بوسيسيو» من القرن السابع عشر بجدران بلون المَغْرة ومصاريع فيروزية باهتة وسقف قرميدي ثُقِّل بالحجارة اتّقاءً للريح. وتحت البيت تنزل المصاطب درجاتٍ: البرتقال أولًا، ثم الليمون، ثم أشجار زيتون أقدم من المبنى نفسه.",
     },
     {
       en: "The house is rented whole and sleeps eight. Its heart is the tafona, the old olive-press room, where the stone mill still stands beside a ten-seat table and a fireplace you could park a mule in. The kitchen has a range, copper pans and a door to the herb garden; a cook from the village will come if you would rather not use them, and her arròs brut and almond cake are reasons to let her. The pool is a converted irrigation tank, long, deep and cold in the way that is welcome in July.",
@@ -28,7 +28,41 @@ const fincaSonBrisa: Accommodation = {
     ar: "وادي سويّر، سيرّا دي ترامونتانا — على بُعد 35 دقيقة من بالما",
   },
   coords: { lat: 39.766, lng: 2.715 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/finca-son-brisa/01.webp",
+      alt: {
+        en: "Ochre Mallorcan farmhouse with turquoise shutters, bougainvillea and potted plants around a cobbled yard",
+        ar: "بيت ريفي مايوركي بلون المَغْرة بمصاريع فيروزية وجهنمية وأصص نباتات حول ساحة مرصوفة بالحصى",
+      },
+      caption: {
+        en: "The front of the house at four in the afternoon.",
+        ar: "واجهة البيت في الرابعة عصرًا.",
+      },
+    },
+    {
+      src: "/images/stays/finca-son-brisa/02.webp",
+      alt: {
+        en: "Olive groves and scrub in a valley of the Serra de Tramuntana, with limestone ridges under scattered cloud",
+        ar: "بساتين زيتون وأحراج في وادٍ من أودية سيرّا دي ترامونتانا، وحواف من الحجر الجيري تحت غيوم متفرقة",
+      },
+      caption: {
+        en: "The Tramuntana, a short walk above the last terrace.",
+        ar: "جبال ترامونتانا، على مسافة مشي قصيرة فوق آخر مصطبة.",
+      },
+    },
+    {
+      src: "/images/stays/finca-son-brisa/03.webp",
+      alt: {
+        en: "Cobbled courtyard of an old Mallorcan estate with a stone well, arched doorways and a vine on the wall",
+        ar: "فناء مرصوف بالحصى في ضيعة مايوركية قديمة، فيه بئر حجرية وأبواب مقوَّسة ودالية على الجدار",
+      },
+      caption: {
+        en: "The clastra: every possessió is built around one.",
+        ar: "«الكلاسترا»: كل ضيعة مايوركية تُبنى حول فناء كهذا.",
+      },
+    },
+  ],
   maxGuests: 8,
   amenities: ["pool", "garden", "kitchen", "private-chef", "fireplace", "mountain-view", "wifi", "air-conditioning"],
   rating: 4.7,

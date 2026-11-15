@@ -23,8 +23,14 @@ const article: Article = {
   readingMinutes: 6,
   cover: {
     src: "/images/journal/the-lemon-terraces-of-amalfi/cover.webp",
-    alt: { en: "FIXME", ar: "FIXME" },
-    caption: { en: "FIXME", ar: "FIXME" },
+    alt: {
+      en: "Steep terraced hillsides of the Amalfi Coast dropping to the sea in warm evening light, the citrus terraces covered with dark netting",
+      ar: "سفوح ساحل أمالفي المدرّجة الشديدة الانحدار تهبط إلى البحر في ضوء المساء الدافئ، ومدرّجات الحمضيات مغطاة بشباك داكنة",
+    },
+    caption: {
+      en: "Looking south towards Salerno. The ruled lines on the slope are terraces; the dark patches are lemon groves under their nets.",
+      ar: "نظرة جنوبًا نحو ساليرنو. الخطوط المسطّرة على المنحدر مدرّجات؛ والبقع الداكنة بساتين ليمون تحت شباكها.",
+    },
   },
   destinationSlug: "amalfi-coast",
   relatedSlugs: ["the-case-for-going-slowly", "a-table-in-the-spice-islands", "siwa-the-oasis-at-the-edge"],
@@ -63,8 +69,14 @@ const article: Article = {
       type: "image",
       image: {
         src: "/images/journal/the-lemon-terraces-of-amalfi/01.webp",
-        alt: { en: "FIXME", ar: "FIXME" },
-        caption: { en: "FIXME", ar: "FIXME" },
+        alt: {
+          en: "View over the rooftops of Maiori from the lemon path, with the green and yellow majolica dome of the collegiate church and the sea beyond",
+          ar: "مشهد فوق أسطح مايوري من درب الليمون، تظهر فيه قبة الكنيسة الكبرى المكسوّة بالخزف الأخضر والأصفر والبحر من ورائها",
+        },
+        caption: {
+          en: "Maiori from the first stretch of the Sentiero dei Limoni, above the tiled dome of the collegiate church.",
+          ar: "مايوري من المقطع الأول لدرب الليمون، فوق القبة المبلّطة للكنيسة الكبرى.",
+        },
       },
     },
     { type: "h2", text: { en: "The path between two towns", ar: "الدرب بين بلدتين" } },
@@ -101,8 +113,14 @@ const article: Article = {
       type: "image",
       image: {
         src: "/images/journal/the-lemon-terraces-of-amalfi/02.webp",
-        alt: { en: "FIXME", ar: "FIXME" },
-        caption: { en: "FIXME", ar: "FIXME" },
+        alt: {
+          en: "Terraced slopes with villas and stone retaining walls rising from the rocky shoreline of the Amalfi Coast, seen from the sea",
+          ar: "منحدرات مدرّجة فيها فيلات وجدران حجرية ساندة ترتفع من الشاطئ الصخري لساحل أمالفي، كما تُرى من البحر",
+        },
+        caption: {
+          en: "From the water the walls read as a single structure, holding the mountain off the shore.",
+          ar: "من البحر تبدو الجدران بنيانًا واحدًا يمسك الجبل عن الشاطئ.",
+        },
       },
     },
     { type: "h2", text: { en: "What it tastes like", ar: "ما مذاقه" } },

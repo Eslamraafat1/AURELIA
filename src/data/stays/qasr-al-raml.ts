@@ -28,7 +28,41 @@ const qasrAlRaml: Accommodation = {
     ar: "شِعب من الحجر الرملي قرب العُلا، على بُعد 30 دقيقة من الحِجر",
   },
   coords: { lat: 26.608, lng: 37.923 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/qasr-al-raml/01.webp",
+      alt: {
+        en: "Turquoise pool running between two red sandstone walls in a canyon at AlUla",
+        ar: "مسبح فيروزي يمتدّ بين جدارين من الحجر الرملي الأحمر في شِعب بالعُلا",
+      },
+      caption: {
+        en: "The pool: a slot of water in the shade of the rock.",
+        ar: "المسبح: شقّ من الماء في ظلّ الصخر.",
+      },
+    },
+    {
+      src: "/images/stays/qasr-al-raml/02.webp",
+      alt: {
+        en: "Square plunge pool and a sunken fire-pit seat on open sand facing sandstone outcrops at AlUla",
+        ar: "حوض غطس مربّع ومجلس غائر حول موقد نار على رمل مفتوح قبالة تكوينات من الحجر الرملي في العُلا",
+      },
+      caption: {
+        en: "Water for the afternoon, fire for the night.",
+        ar: "ماء للعصر، ونار للّيل.",
+      },
+    },
+    {
+      src: "/images/stays/qasr-al-raml/03.webp",
+      alt: {
+        en: "Row of dark tented suites on the sand at the foot of a towering sandstone cliff in AlUla",
+        ar: "صفّ من الأجنحة الخيامية الداكنة على الرمل عند قدم جرف شاهق من الحجر الرملي في العُلا",
+      },
+      caption: {
+        en: "The tents keep close to the cliff, which keeps off the wind.",
+        ar: "تلتصق الخيام بالجرف، والجرف يردّ عنها الريح.",
+      },
+    },
+  ],
   maxGuests: 34,
   amenities: ["pool", "spa", "restaurant", "breakfast", "mountain-view", "air-conditioning", "wifi", "airport-transfer"],
   rating: 4.8,

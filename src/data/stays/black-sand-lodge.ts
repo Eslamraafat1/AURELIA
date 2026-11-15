@@ -28,7 +28,41 @@ const blackSandLodge: Accommodation = {
     ar: "قرب فيك إي ميردال، على بُعد ساعتين ونصف من ريكيافيك",
   },
   coords: { lat: 63.419, lng: -19.006 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/black-sand-lodge/01.webp",
+      alt: {
+        en: "Basalt stack standing in a still lagoon on the black sand of Reynisfjara, with the Reynisdrangar sea stacks in the distance",
+        ar: "عمود بازلتي قائم في بحيرة ساكنة على رمال رينيسفيارا السوداء، وصخور رينيسدرانغار البحرية في البعيد",
+      },
+      caption: {
+        en: "The beach below the lodge, on a rare windless morning.",
+        ar: "الشاطئ أسفل النُّزل، في صباح نادر بلا ريح.",
+      },
+    },
+    {
+      src: "/images/stays/black-sand-lodge/02.webp",
+      alt: {
+        en: "Basalt cliff and white surf on the black beach at Reynisfjara, with the Reynisdrangar stacks offshore",
+        ar: "جرف بازلتي وزبد أبيض على الشاطئ الأسود في رينيسفيارا، وصخور رينيسدرانغار في عرض البحر",
+      },
+      caption: {
+        en: "Reynisdrangar, ten minutes from the door.",
+        ar: "رينيسدرانغار، على بُعد عشر دقائق من الباب.",
+      },
+    },
+    {
+      src: "/images/stays/black-sand-lodge/03.webp",
+      alt: {
+        en: "Low stone huts with thick turf roofs beneath a green cliff in southern Iceland",
+        ar: "أكواخ حجرية منخفضة بأسقف سميكة من العشب تحت جرف أخضر في جنوب آيسلندا",
+      },
+      caption: {
+        en: "The old way of building here, and the idea the lodge borrowed.",
+        ar: "طريقة البناء القديمة هنا، والفكرة التي استعارها النُّزل.",
+      },
+    },
+  ],
   maxGuests: 38,
   amenities: ["restaurant", "bar", "breakfast", "hot-tub", "spa", "fireplace", "sea-view", "mountain-view", "wifi"],
   rating: 4.8,

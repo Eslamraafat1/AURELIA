@@ -63,8 +63,74 @@ const bali: Destination = {
   ],
   priceFrom: 180,
   priceTo: 520,
-  /*COVER*/
-  /*GALLERY*/
+  cover: {
+    src: "/images/destinations/bali/cover.webp",
+    alt: {
+      en: "Thatched, many-tiered temple shrines on small islets in a still lake, with cloud lying on the forested hills behind",
+      ar: "أضرحة معبد بأسقف قشّية متعددة الطبقات على جزر صغيرة في بحيرة ساكنة، والغيم يغطي التلال المشجّرة خلفها",
+    },
+    caption: {
+      en: "Pura Ulun Danu Bratan, the lake temple that watches over the island's irrigation water.",
+      ar: "معبد أولون دانو براتان، معبد البحيرة الساهر على مياه الريّ في الجزيرة.",
+    },
+  },
+  gallery: [
+    {
+      src: "/images/destinations/bali/01.webp",
+      alt: {
+        en: "Steep green rice terraces curving around a hillside, with coconut palms rising among them",
+        ar: "مدرّجات أرز خضراء شديدة الانحدار تلتف حول سفح تل، وبينها ترتفع أشجار جوز الهند",
+      },
+      caption: {
+        en: "Tegallalang, north of Ubud: terraces cut by hand and watered by the subak.",
+        ar: "تيغالالانغ شمال أوبود: مدرّجات شُقّت باليد ويرويها نظام السوباك.",
+      },
+    },
+    {
+      src: "/images/destinations/bali/02.webp",
+      alt: {
+        en: "A sheer limestone headland topped with green scrub, long lines of white surf breaking at its foot",
+        ar: "رأس صخري قائم من الحجر الجيري يكسو قمته غطاء أخضر، وخطوط طويلة من الزبد الأبيض تتكسر عند قدمه",
+      },
+      caption: {
+        en: "The cliffs at Uluwatu, seventy metres above the Indian Ocean swell.",
+        ar: "أجراف أولواتو، سبعون مترًا فوق أمواج المحيط الهندي.",
+      },
+    },
+    {
+      src: "/images/destinations/bali/03.webp",
+      alt: {
+        en: "Small palm-leaf trays filled with bright flower petals, shredded leaves and incense sticks, set out on the ground",
+        ar: "صوانٍ صغيرة من سعف النخيل مملوءة ببتلات زهور زاهية وأوراق مقطّعة وأعواد بخور، موضوعة على الأرض",
+      },
+      caption: {
+        en: "Canang sari, the daily offering: made each morning, gone by evening.",
+        ar: "«تشانانغ ساري»، قربان كل يوم: يُصنع في الصباح ويزول مع المساء.",
+      },
+    },
+    {
+      src: "/images/destinations/bali/04.webp",
+      alt: {
+        en: "Dark volcanic peaks in silhouette above a crater lake and low cloud, under a sky turning gold and violet at dawn",
+        ar: "قمم بركانية داكنة تظهر ظلالًا فوق بحيرة الفوهة وغيوم منخفضة، تحت سماء تتلوّن بالذهبي والبنفسجي عند الفجر",
+      },
+      caption: {
+        en: "First light from the rim of Mount Batur, looking across the lake to Abang and Agung.",
+        ar: "أول الضوء من حافة جبل باتور، والنظر يمتد عبر البحيرة إلى جبلَي أبانغ وأغونغ.",
+      },
+    },
+    {
+      src: "/images/destinations/bali/05.webp",
+      alt: {
+        en: "A tall tiered stone fountain surrounded by carved statues in a formal garden backed by rainforest",
+        ar: "نافورة حجرية عالية متعددة الطبقات تحيط بها تماثيل منحوتة في حديقة منسّقة ومن خلفها غابة مطيرة",
+      },
+      caption: {
+        en: "Tirta Gangga, the water palace built by the last raja of Karangasem in 1946.",
+        ar: "تيرتا غانغا، قصر الماء الذي شيّده آخر راجا لكارانغاسِم عام 1946.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Walk the rice terraces early", ar: "تمشَّ بين مدرّجات الأرز باكرًا" },

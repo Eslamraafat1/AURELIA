@@ -28,7 +28,41 @@ const chaletAlpenglow: Accommodation = {
     ar: "فينغن، على بُعد 14 دقيقة بالقطار المسنَّن من لاوتربرونن",
   },
   coords: { lat: 46.605, lng: 7.922 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/chalet-alpenglow/01.webp",
+      alt: {
+        en: "Dark timber chalets and the rack railway at Wengen, with the snow-covered Jungfrau above the Lauterbrunnen valley",
+        ar: "شاليهات من الخشب الداكن وسكّة القطار المسنَّن في فينغن، وفوق وادي لاوتربرونن قمة يونغفراو المكلَّلة بالثلج",
+      },
+      caption: {
+        en: "Wengen in July: geraniums, cowbells and the Jungfrau.",
+        ar: "فينغن في يوليو: إبرة الراعي وأجراس الأبقار ويونغفراو.",
+      },
+    },
+    {
+      src: "/images/stays/chalet-alpenglow/02.webp",
+      alt: {
+        en: "The village of Wengen under snow on its sunny shelf above the valley, ringed by dark spruce forest",
+        ar: "قرية فينغن تحت الثلج على شرفتها المشمسة فوق الوادي، تحيط بها غابة التنّوب الداكنة",
+      },
+      caption: {
+        en: "In winter the village goes quiet and white.",
+        ar: "في الشتاء تصمت القرية وتبيضّ.",
+      },
+    },
+    {
+      src: "/images/stays/chalet-alpenglow/03.webp",
+      alt: {
+        en: "The glaciated north-west face of the Jungfrau and the Silberhorn seen from Wengernalp",
+        ar: "الوجه الشمالي الغربي الجليدي لقمة يونغفراو وقمة زيلبرهورن كما يُريان من فينغرنالب",
+      },
+      caption: {
+        en: "What fills the south-facing windows.",
+        ar: "ما يملأ النوافذ المتّجهة جنوبًا.",
+      },
+    },
+  ],
   maxGuests: 26,
   amenities: ["mountain-view", "fireplace", "spa", "hot-tub", "restaurant", "bar", "breakfast", "wifi"],
   rating: 4.7,

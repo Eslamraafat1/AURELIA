@@ -66,12 +66,12 @@ const cappadocia: Destination = {
   cover: {
     src: "/images/destinations/cappadocia/cover.webp",
     alt: {
-      en: "Dozens of hot air balloons in a cloud-streaked dawn sky above two cone-shaped rock pinnacles",
-      ar: "عشرات المناطيد في سماء فجر تخطّطها الغيوم فوق صخرتين مخروطيتين",
+      en: "Hot air balloons drifting under a cloud-streaked dawn sky above pale rock pinnacles and a valley of young poplars",
+      ar: "مناطيد تنساب تحت سماء فجر تخطّطها الغيوم، فوق صخور مدبّبة شاحبة ووادٍ تنتشر فيه أشجار الحَور الفتيّة",
     },
     caption: {
-      en: "Sunrise near Uçhisar: the balloons rise together and scatter with the first wind.",
-      ar: "الشروق قرب أوتشيسار: ترتفع المناطيد معًا ثم تتفرق مع أول نسمة.",
+      en: "Just after sunrise: the balloons rise together and scatter with the first wind.",
+      ar: "بُعيد الشروق: ترتفع المناطيد معًا ثم تتفرق مع أول نسمة.",
     },
   },
   gallery: [

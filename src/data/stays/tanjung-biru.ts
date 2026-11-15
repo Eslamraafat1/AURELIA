@@ -28,7 +28,41 @@ const tanjungBiru: Accommodation = {
     ar: "خليج جيمباران، على بُعد 15 دقيقة من مطار نغوراه راي",
   },
   coords: { lat: -8.79, lng: 115.16 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/tanjung-biru/01.webp",
+      alt: {
+        en: "Curving resort pool beneath tall coconut palms on Bali's south coast, with parasols and the sea beyond",
+        ar: "مسبح منتجع متعرّج تحت نخيل جوز هند باسق على ساحل بالي الجنوبي، مع مظلات والبحر من ورائه",
+      },
+      caption: {
+        en: "Palms, water and the sea a few steps past the last sunbed.",
+        ar: "نخيل وماء، والبحر على بُعد خطوات من آخر سرير استلقاء.",
+      },
+    },
+    {
+      src: "/images/stays/tanjung-biru/02.webp",
+      alt: {
+        en: "Sun setting over the Indian Ocean beyond an infinity pool, with frangipani branches in silhouette",
+        ar: "الشمس تغرب فوق المحيط الهندي خلف مسبح لامتناهٍ، وأغصان الياسمين الهندي ظلال سوداء",
+      },
+      caption: {
+        en: "The day's main event, seen from the water.",
+        ar: "حدثُ اليوم الأهمّ، كما يُرى من الماء.",
+      },
+    },
+    {
+      src: "/images/stays/tanjung-biru/03.webp",
+      alt: {
+        en: "Thatched pavilion beside a blue lagoon pool edged with tropical planting at a Bali beach resort",
+        ar: "جناح مسقوف بالقش بجانب مسبح أزرق تحفّه نباتات استوائية في منتجع شاطئي في بالي",
+      },
+      caption: {
+        en: "Pavilions rather than corridors, gardens rather than lobbies.",
+        ar: "أجنحة متفرقة بدل الممرّات، وحدائق بدل الأبهاء.",
+      },
+    },
+  ],
   maxGuests: 70,
   amenities: ["beach-access", "pool", "sea-view", "spa", "restaurant", "bar", "breakfast", "yoga", "air-conditioning"],
   rating: 4.6,

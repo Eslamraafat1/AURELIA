@@ -15,7 +15,10 @@ export async function getTheme(): Promise<Theme | null> {
 }
 
 export const SITE_NAME = "AURELIA®";
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+/** Explicit override, else the Vercel production domain, else localhost for development. */
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
 
 /**
  * Localised metadata for a route.

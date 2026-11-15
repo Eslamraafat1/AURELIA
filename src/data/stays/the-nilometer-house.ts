@@ -28,7 +28,41 @@ const theNilometerHouse: Accommodation = {
     ar: "المنيل، جزيرة الروضة — على بُعد 15 دقيقة من ميدان التحرير",
   },
   coords: { lat: 30.015, lng: 31.227 },
-  images: [],
+  images: [
+    {
+      src: "/images/stays/the-nilometer-house/01.webp",
+      alt: {
+        en: "Sun low over the Nile in central Cairo, with moored river boats in the foreground and the Cairo Tower on the skyline",
+        ar: "الشمس منخفضة فوق النيل في وسط القاهرة، وفي المقدمة مراكب نهرية راسية وبرج القاهرة عند الأفق",
+      },
+      caption: {
+        en: "Five o'clock on the river, when Cairo finally exhales.",
+        ar: "الخامسة مساءً على النهر، حين تتنفّس القاهرة أخيرًا.",
+      },
+    },
+    {
+      src: "/images/stays/the-nilometer-house/02.webp",
+      alt: {
+        en: "Wall of turned-wood mashrabiya screens and coloured glass windows glowing inside a historic Cairo house",
+        ar: "جدار من مشربيات الخشب المخروط ونوافذ الزجاج الملوَّن يتوهّج داخل بيت قاهري تاريخي",
+      },
+      caption: {
+        en: "Mashrabiya, Cairo's oldest answer to the afternoon sun.",
+        ar: "المشربية، أقدم جواب قاهري على شمس العصر.",
+      },
+    },
+    {
+      src: "/images/stays/the-nilometer-house/03.webp",
+      alt: {
+        en: "Ornate room in the Manial Palace on Roda Island with tiled walls, gilded calligraphy and a carved lattice window",
+        ar: "قاعة مزخرفة في قصر المنيل بجزيرة الروضة بجدران من القاشاني وخطّ عربي مذهَّب ونافذة من الخشب المشبَّك",
+      },
+      caption: {
+        en: "The neighbour: Prince Mohamed Ali's palace, ten minutes up the island.",
+        ar: "الجار: قصر الأمير محمد علي، على بُعد عشر دقائق شمالًا في الجزيرة.",
+      },
+    },
+  ],
   maxGuests: 50,
   amenities: ["pool", "restaurant", "bar", "breakfast", "wifi", "air-conditioning", "airport-transfer"],
   rating: 4.5,

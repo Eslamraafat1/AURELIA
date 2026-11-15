@@ -63,8 +63,74 @@ const iceland: Destination = {
   ],
   priceFrom: 380,
   priceTo: 900,
-  /*COVER*/
-  /*GALLERY*/
+  cover: {
+    src: "/images/destinations/iceland/cover.webp",
+    alt: {
+      en: "A jagged grey mountain ridge above black sand dunes tufted with golden grass, under a sky streaked pink at daybreak",
+      ar: "سلسلة جبلية رمادية مسنّنة فوق كثبان من الرمل الأسود تعلوها خصل من العشب الذهبي، تحت سماء تخطّطها حمرة الفجر",
+    },
+    caption: {
+      en: "Vestrahorn from the black dunes of Stokksnes, where the south-coast road finally turns north.",
+      ar: "جبل فيسترهورن من كثبان ستوكسنيس السوداء، حيث ينعطف طريق الساحل الجنوبي أخيرًا نحو الشمال.",
+    },
+  },
+  gallery: [
+    {
+      src: "/images/destinations/iceland/01.webp",
+      alt: {
+        en: "A broad waterfall dropping in a single white sheet from a green cliff into a cloud of spray",
+        ar: "شلال عريض يهوي ستارةً بيضاء واحدة من جرف أخضر إلى سحابة من الرذاذ",
+      },
+      caption: {
+        en: "Skógafoss in July, falling off what was once the island's coastline.",
+        ar: "سكوغافوس في يوليو، يهوي من حافة كانت ذات يوم ساحل الجزيرة.",
+      },
+    },
+    {
+      src: "/images/destinations/iceland/02.webp",
+      alt: {
+        en: "Pale blue icebergs floating on a calm lagoon with a glacier and mountains in the haze behind",
+        ar: "جبال جليدية بأزرق شاحب تطفو على بحيرة ساكنة، ومن خلفها نهر جليدي وجبال يلفّها الضباب",
+      },
+      caption: {
+        en: "Jökulsárlón: a freshly rolled iceberg shows its blue underside before the air turns it white.",
+        ar: "يوكولسارلون: جبل جليدي انقلب للتوّ يكشف باطنه الأزرق قبل أن يبيّضه الهواء.",
+      },
+    },
+    {
+      src: "/images/destinations/iceland/03.webp",
+      alt: {
+        en: "Two dark sea stacks standing in rough surf off a black sand beach under a pale sky",
+        ar: "صخرتان بحريتان داكنتان تنتصبان وسط موج هائج قبالة شاطئ من الرمل الأسود تحت سماء شاحبة",
+      },
+      caption: {
+        en: "The Reynisdrangar stacks off Reynisfjara; folklore says they are trolls caught by the sunrise.",
+        ar: "صخور رينيسدرانغار قبالة رينيسفيارا؛ تقول الحكايات الشعبية إنها غيلان أدركها الشروق فتحجّرت.",
+      },
+    },
+    {
+      src: "/images/destinations/iceland/04.webp",
+      alt: {
+        en: "A small white church with a red roof on a snowy hill beneath green curtains of northern lights",
+        ar: "كنيسة بيضاء صغيرة بسقف أحمر على تلة يكسوها الثلج، تحت ستائر خضراء من الشفق القطبي",
+      },
+      caption: {
+        en: "The aurora over the church at Vík, on a clear and very cold night.",
+        ar: "الشفق القطبي فوق كنيسة فيك، في ليلة صافية شديدة البرودة.",
+      },
+    },
+    {
+      src: "/images/destinations/iceland/05.webp",
+      alt: {
+        en: "A low turf-roofed church with a white cross, half sunk into the grass behind a stone wall, with trees and a mountainside beyond",
+        ar: "كنيسة منخفضة بسقف من العشب يعلوها صليب أبيض، تكاد تغوص في المرج خلف جدار حجري، ومن ورائها أشجار وسفح جبل",
+      },
+      caption: {
+        en: "The turf church at Hof, built in the 1880s and insulated the old way, with earth and grass.",
+        ar: "كنيسة هوف المسقوفة بالعشب، بُنيت في ثمانينيات القرن التاسع عشر وعُزلت على الطريقة القديمة: بالتراب والعشب.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Walk on a glacier", ar: "امشِ على نهر جليدي" },

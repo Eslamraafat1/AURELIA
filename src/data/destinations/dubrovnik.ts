@@ -59,9 +59,50 @@ const dubrovnik: Destination = {
   priceTo: 560,
   cover: {
     src: "/images/destinations/dubrovnik/cover.webp",
-    alt: { en: "__COVER_ALT__", ar: "__COVER_ALT__" },
+    alt: {
+      en: "The walled old town of Dubrovnik with its terracotta roofs and harbour seen from Mount Srđ, surrounded by the deep blue Adriatic",
+      ar: "بلدة دوبروفنيك القديمة المسوّرة بسقوفها القرميدية ومرفئها كما تُرى من جبل سرج، يحيط بها الأدرياتيكي بزرقته العميقة",
+    },
+    caption: {
+      en: "Dubrovnik from Mount Srđ: the whole of the old republic inside one ring of wall.",
+      ar: "دوبروفنيك من جبل سرج: الجمهورية القديمة كلها داخل طوق واحد من الأسوار.",
+    },
   },
-  gallery: [],
+  gallery: [
+    {
+      src: "/images/destinations/dubrovnik/01.webp",
+      alt: {
+        en: "The pale stone city walls of Dubrovnik running along the top of a sea cliff, with waves breaking on the rocks below",
+        ar: "أسوار دوبروفنيك الحجرية الشاحبة تمتد على قمة جرف بحري، والأمواج تتكسر على الصخور تحتها",
+      },
+      caption: {
+        en: "The seaward walls, built straight up from the cliff edge.",
+        ar: "الأسوار المواجهة للبحر، مرفوعة من حافة الجرف مباشرة.",
+      },
+    },
+    {
+      src: "/images/destinations/dubrovnik/02.webp",
+      alt: {
+        en: "Stradun seen from above, running between terracotta roofs past the Franciscan bell tower towards the clock tower",
+        ar: "شارع سترادون من الأعلى، يمتد بين السقوف القرميدية بمحاذاة برج أجراس دير الفرنسيسكان نحو برج الساعة",
+      },
+      caption: {
+        en: "Stradun from the walls above the Pile Gate, the Franciscan bell tower in the foreground.",
+        ar: "سترادون من الأسوار فوق بوابة بيله، وفي المقدمة برج أجراس الفرنسيسكان.",
+      },
+    },
+    {
+      src: "/images/destinations/dubrovnik/03.webp",
+      alt: {
+        en: "Small boats moored in the old harbour of Dubrovnik beneath the Fortress of St John, with the wooded island of Lokrum beyond",
+        ar: "قوارب صغيرة راسية في مرفأ دوبروفنيك القديم عند أسفل حصن القديس يوحنا، ومن ورائه جزيرة لوكروم المشجّرة",
+      },
+      caption: {
+        en: "The old harbour, with Lokrum ten minutes away across the water.",
+        ar: "المرفأ القديم، ولوكروم على عشر دقائق عبر الماء.",
+      },
+    },
+  ],
   thingsToDo: [
     {
       title: { en: "Walk the walls at opening time", ar: "امشِ على الأسوار ساعة فتحها" },
