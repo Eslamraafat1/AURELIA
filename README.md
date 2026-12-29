@@ -119,3 +119,7 @@ properties, hosts and authors described alongside them are fictional.
 - Removing a day or an activity has no undo.
 - Seeded demo journeys (names and notes) are in English only.
 - Coordinates for points of interest are approximate.
+
+---
+
+Built by [Eslam Raafat](https://new-portfolio-ashy-xi.vercel.app), freelance frontend developer in Egypt.

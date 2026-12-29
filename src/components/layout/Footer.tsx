@@ -165,6 +165,7 @@ export function Footer() {
             >
               {c.actions.resetDemo}
             </button>
+            <a href="https://new-portfolio-ashy-xi.vercel.app" rel="author" target="_blank" className="label-caps ms-3 inline-flex h-10 items-center !text-[0.6875rem] hover:underline"><bdi dir="ltr">Built by Eslam Raafat</bdi></a>
           </div>
         </div>
       </div>
