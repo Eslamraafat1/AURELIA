@@ -52,7 +52,7 @@ export function CoverHero({
       <motion.div
         className="absolute inset-0"
         initial={reduce ? { opacity: 0 } : { clipPath: "inset(0% 0% 100% 0%)" }}
-        animate={reduce ? { opacity: 1 } : { clipPath: "inset(0% 0% 0% 0%)" }}
+        animate={{ opacity: 1, clipPath: "inset(0% 0% 0% 0%)" }}
         transition={{ duration: DURATION.cine, ease: EASE_CINE, delay: 0.2 }}
       >
         <motion.div className="absolute inset-0 will-change-transform" style={reduce ? undefined : { y, scale }}>

@@ -123,8 +123,8 @@ export function MaskReveal({
       className={cn("overflow-hidden", className)}
       initial={reduce ? { opacity: 0 } : { clipPath: hiddenClip }}
       {...(immediate
-        ? { animate: reduce ? { opacity: 1 } : { clipPath: "inset(0% 0% 0% 0%)" } }
-        : { whileInView: reduce ? { opacity: 1 } : { clipPath: "inset(0% 0% 0% 0%)" }, viewport: VIEWPORT })}
+        ? { animate: { opacity: 1, clipPath: "inset(0% 0% 0% 0%)" } }
+        : { whileInView: { opacity: 1, clipPath: "inset(0% 0% 0% 0%)" }, viewport: VIEWPORT })}
       transition={{ duration: DURATION.cine, delay, ease: EASE_CINE }}
     >
       <motion.div
